@@ -4,85 +4,85 @@
 <context>
     <name>Application</name>
     <message>
-        <location filename="../src/app/app.cpp" line="3656"/>
+        <location filename="../src/app/app.cpp" line="3675"/>
         <source>disabled</source>
         <comment>label next to a disabled media player</comment>
         <translation>kikapcsolva</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="3663"/>
+        <location filename="../src/app/app.cpp" line="3682"/>
         <source>enabled</source>
         <comment>label next to an enabled media player</comment>
         <translation>bekapcsolva</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="3668"/>
+        <location filename="../src/app/app.cpp" line="3687"/>
         <source>now active</source>
         <comment>label next to an active media player</comment>
         <translation>aktív</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="3704"/>
+        <location filename="../src/app/app.cpp" line="3723"/>
         <source>{media_title} by {media_artist}</source>
         <comment>media title and artist</comment>
         <translation>{media_title} - {media_artist}</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="3761"/>
+        <location filename="../src/app/app.cpp" line="3780"/>
         <source>Presence disabled</source>
         <comment>checkbox text: presence is currently disabled</comment>
         <translation>Tevékenység kikapcsolva</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="3764"/>
+        <location filename="../src/app/app.cpp" line="3783"/>
         <source>Click to enable</source>
         <comment>click the checkbox to enable the presence again</comment>
         <translation>Kattints a bekapcsoláshoz</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="3768"/>
+        <location filename="../src/app/app.cpp" line="3788"/>
         <source>Presence is enabled</source>
         <comment>checkbox text: the presence is enabled, but not active</comment>
         <translation>Tevékenység bekapcsolva</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="3773"/>
+        <location filename="../src/app/app.cpp" line="3793"/>
         <source>Waiting for Discord</source>
         <comment>status text: discord is not detected yet</comment>
         <translation>Várakozás a Discord-ra</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="3779"/>
+        <location filename="../src/app/app.cpp" line="3800"/>
         <source>Waiting for media playback</source>
         <comment>status text: no media is detected on the device</comment>
         <translation>Várakozás média lejátszásra</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="3783"/>
+        <location filename="../src/app/app.cpp" line="3805"/>
         <source>Presence is active</source>
         <comment>checkbox text: media is shared in the user&apos;s discord activity</comment>
         <translation>Tevékenység aktív</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="4357"/>
+        <location filename="../src/app/app.cpp" line="4400"/>
         <source>Donate</source>
         <comment>button</comment>
         <translation>Adományozás</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="4362"/>
+        <location filename="../src/app/app.cpp" line="4405"/>
         <source>Support my work with a small donation</source>
         <comment>donate button: hover text</comment>
         <translation>Támogasd a munkámat egy kis adománnyal</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="4369"/>
+        <location filename="../src/app/app.cpp" line="4412"/>
         <source>Exit</source>
         <comment>button: close the application</comment>
         <translation>Kilépés</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="4470"/>
+        <location filename="../src/app/app.cpp" line="4514"/>
         <source>Toggle presence per application</source>
         <comment>text above the list of detected media players</comment>
         <translation>Tevékenység beállítása alkalmazásonként</translation>
@@ -307,7 +307,7 @@
         <translation type="vanished">{app_name} logó</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="4374"/>
+        <location filename="../src/app/app.cpp" line="4417"/>
         <source>Settings</source>
         <comment>button: general settings, keep this short, ideally a single word</comment>
         <translation>Beállítások</translation>
@@ -328,19 +328,19 @@
         <translation type="vanished">Hogyan működik?</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="3517"/>
+        <location filename="../src/app/app.cpp" line="3536"/>
         <source>Automation permission denied</source>
         <comment>popup window title that explains that macOS app automation permission is denied</comment>
         <translation>Automatizálási engedély megtagadva</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="3523"/>
+        <location filename="../src/app/app.cpp" line="3542"/>
         <source>&lt;p&gt;&lt;b&gt;{app_name} is not allowed to automate &quot;{player_name}&quot;.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Open your system settings and enable automation for &quot;{player_name}&quot; under &quot;Privacy&amp;nbsp;&amp;amp;&amp;nbsp;Security&quot; &gt; &quot;Automation&quot; &gt; &quot;{app_name}&quot;.&lt;/p&gt;</source>
         <comment>explanation for macOS users where to enable app automation</comment>
         <translation>&lt;p&gt;&lt;b&gt;{app_name} nem szabad automatizálni &quot;{player_name}&quot;.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Nyissa meg a rendszerbeállításokat, és engedélyezze az automatizálást a &quot;{player_name}&quot; az &quot;Adatvédelem &amp;nbsp;&amp;amp;&amp;nbsp;Biztonság&quot; &gt; &quot;Automation&quot; &gt; &quot;{app_name}&quot;.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="3537"/>
+        <location filename="../src/app/app.cpp" line="3556"/>
         <source>Open settings</source>
         <comment>open the system settings of the device</comment>
         <translation>Nyissia meg a beállításokat</translation>
@@ -386,14 +386,14 @@
         <translation type="vanished">Frissítések automatikus telepítése</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6026"/>
-        <location filename="../src/app/app.cpp" line="6521"/>
+        <location filename="../src/app/app.cpp" line="6070"/>
+        <location filename="../src/app/app.cpp" line="6566"/>
         <source>Check for updates</source>
         <comment>general settings action</comment>
         <translation>Frissítés keresése</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6038"/>
+        <location filename="../src/app/app.cpp" line="6082"/>
         <source>Checking for updates...</source>
         <comment>general settings: status text while waiting for the update check</comment>
         <translation>Frissítések keresése...</translation>
@@ -424,7 +424,7 @@
         <translation type="vanished">{app_name} megnyitása a gép indulásakor</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="5917"/>
+        <location filename="../src/app/app.cpp" line="5961"/>
         <source>Help</source>
         <comment>button: opens the help menu, keep this short, ideally a single word</comment>
         <translation>Segítség</translation>
@@ -435,223 +435,229 @@
         <translation type="vanished">A médialejátszóm nem ismerhető fel</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="2163"/>
+        <location filename="../src/app/app.cpp" line="2173"/>
         <source>News from the developer</source>
         <comment>News tray menu title: This shows news about the app from the developer</comment>
         <translation>Hirek a developertol</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="2193"/>
+        <location filename="../src/app/app.cpp" line="2203"/>
         <source>Dismiss</source>
         <comment>News tray menu hint: Dismisses/ignores the news hint and removes it</comment>
         <translation>Elvetés</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="2308"/>
+        <location filename="../src/app/app.cpp" line="2318"/>
         <source>There currently are no news from the developer. Check back later or enable news notifications in the settings to get notified as soon as there are any news available.</source>
         <comment>popup: shown when there are no latest news available</comment>
         <translation>Jelenleg nincsenek hírek a developertol. Nézz vissza később, vagy engedélyezd a hírekről szóló értesítéseket a beállításokban, hogy értesítést kapj, amint új hírek jelennek meg.</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="5921"/>
+        <location filename="../src/app/app.cpp" line="4383"/>
+        <source>Clear current presence</source>
+        <comment>checkbox text: clear the current presence once without disabling presence entirely. this appears when paused media is shown and there is no other way to clear the Discord presence</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/app/app.cpp" line="5965"/>
         <source>Something is not working</source>
         <comment>help link: opens troubleshooting page</comment>
         <translation>Valami nem működik</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="5928"/>
+        <location filename="../src/app/app.cpp" line="5972"/>
         <source>Submit detected media players</source>
         <comment>help link: opens a github issue with all detected media players</comment>
         <translation>Felismert médialejátszó beküldése</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="5935"/>
+        <location filename="../src/app/app.cpp" line="5979"/>
         <source>Report a problem on GitHub</source>
         <comment>help link</comment>
         <translation>Probléma jelentése GitHub-on</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="5941"/>
+        <location filename="../src/app/app.cpp" line="5985"/>
         <source>Join our Discord server</source>
         <comment>help link</comment>
         <translation>Csatlakozás a Discord szerverünkre</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="5948"/>
+        <location filename="../src/app/app.cpp" line="5992"/>
         <source>Support development with a donation</source>
         <comment>help link</comment>
         <translation>A fejlesztés támogatása</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="5954"/>
+        <location filename="../src/app/app.cpp" line="5998"/>
         <source>Star the project on GitHub</source>
         <comment>help link</comment>
         <translation>A projekt csillagozása a GitHub-on</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="5960"/>
+        <location filename="../src/app/app.cpp" line="6004"/>
         <source>What&apos;s coming next?</source>
         <comment>help link: opens the project roadmap page</comment>
         <translation>Mi következik?</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="5967"/>
+        <location filename="../src/app/app.cpp" line="6011"/>
         <source>Privacy Notice</source>
         <comment>help link: make sure this uses the proper legal terminology</comment>
         <translation>Adatvédelmi tájékoztató</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="5974"/>
-        <location filename="../src/app/app.cpp" line="8209"/>
+        <location filename="../src/app/app.cpp" line="6018"/>
+        <location filename="../src/app/app.cpp" line="8255"/>
         <source>About</source>
         <comment>about the app: you may use {app_name} to refer to the application</comment>
         <translation>Névjegy</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6020"/>
+        <location filename="../src/app/app.cpp" line="6064"/>
         <source>You are using version {version}</source>
         <comment>help menu info text</comment>
         <translation>Az alábbi verziót használod: {version}</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6045"/>
+        <location filename="../src/app/app.cpp" line="6089"/>
         <source>View the latest news</source>
         <comment>help menu: opens a popup with the latest news</comment>
         <translation>Nézze a legfrissebb híreket</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6053"/>
+        <location filename="../src/app/app.cpp" line="6097"/>
         <source>View changelog</source>
         <comment>help menu: opens the changelog popup</comment>
         <translation>Frissítési jegyzet megtekintése</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6417"/>
-        <location filename="../src/app/app.cpp" line="6741"/>
-        <location filename="../src/app/app.cpp" line="6767"/>
-        <location filename="../src/app/app.cpp" line="6775"/>
+        <location filename="../src/app/app.cpp" line="6462"/>
+        <location filename="../src/app/app.cpp" line="6786"/>
+        <location filename="../src/app/app.cpp" line="6812"/>
+        <location filename="../src/app/app.cpp" line="6820"/>
         <source>New version available</source>
         <comment>update hint text</comment>
         <translation>Új verzió elérhető</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6422"/>
-        <location filename="../src/app/app.cpp" line="6922"/>
+        <location filename="../src/app/app.cpp" line="6467"/>
+        <location filename="../src/app/app.cpp" line="6967"/>
         <source>Click to download version {version}</source>
         <comment>update button</comment>
         <translation>Kattints a {version} verzió letöltéséhez</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6579"/>
+        <location filename="../src/app/app.cpp" line="6624"/>
         <source>Cancelling downloads...</source>
         <comment>status text</comment>
         <translation>Letöltések törlése...</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6587"/>
-        <location filename="../src/app/app.cpp" line="8055"/>
+        <location filename="../src/app/app.cpp" line="6632"/>
+        <location filename="../src/app/app.cpp" line="8101"/>
         <source>Install</source>
         <comment>popup button</comment>
         <translation>Telepítés</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6605"/>
+        <location filename="../src/app/app.cpp" line="6650"/>
         <source>Automatic updates are enabled</source>
         <comment>checkbox status text</comment>
         <translation>Automatikus frissítés bekapcsolva</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6607"/>
-        <location filename="../src/app/app.cpp" line="6655"/>
-        <location filename="../src/app/app.cpp" line="6865"/>
+        <location filename="../src/app/app.cpp" line="6652"/>
+        <location filename="../src/app/app.cpp" line="6700"/>
+        <location filename="../src/app/app.cpp" line="6910"/>
         <source>Enable automatic updates</source>
         <comment>checkbox text</comment>
         <translation>Automatikus frissítés bekapcsolása</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6632"/>
-        <location filename="../src/app/app.cpp" line="8056"/>
+        <location filename="../src/app/app.cpp" line="6677"/>
+        <location filename="../src/app/app.cpp" line="8102"/>
         <source>Installing...</source>
         <comment>update hint text</comment>
         <translation>Telepítés...</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6665"/>
+        <location filename="../src/app/app.cpp" line="6710"/>
         <source>Automatic updates are disabled</source>
         <comment>checkbox status text</comment>
         <translation>Automatikus frissítés kikapcsolva</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6744"/>
+        <location filename="../src/app/app.cpp" line="6789"/>
         <source>Click to install version {version}</source>
         <comment>update button</comment>
         <translation>Kattints a {version} verzió telepítéséhez</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6754"/>
+        <location filename="../src/app/app.cpp" line="6799"/>
         <source>Visit the download page</source>
         <comment>button: opens the downloads page for the app</comment>
         <translation>Letöltő weboldal megtekintése</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6765"/>
-        <location filename="../src/app/app.cpp" line="6772"/>
+        <location filename="../src/app/app.cpp" line="6810"/>
+        <location filename="../src/app/app.cpp" line="6817"/>
         <source>Installing update...</source>
         <comment>update hint text</comment>
         <translation>Frissítések telepítése...</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6801"/>
-        <location filename="../src/app/app.cpp" line="6806"/>
+        <location filename="../src/app/app.cpp" line="6846"/>
+        <location filename="../src/app/app.cpp" line="6851"/>
         <source>No updates available</source>
         <comment>update hint text</comment>
         <translation>Nincs elérhető frissítés</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6833"/>
+        <location filename="../src/app/app.cpp" line="6878"/>
         <source>Updated to version {version}</source>
         <comment>update hint text</comment>
         <translation>Frissíts erre a verzióra: {version}</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6836"/>
+        <location filename="../src/app/app.cpp" line="6881"/>
         <source>Restart the application</source>
         <comment>update hint text</comment>
         <translation>Indítsd újra az alkalmazást</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6844"/>
+        <location filename="../src/app/app.cpp" line="6889"/>
         <source>Something went wrong</source>
         <comment>update hint text</comment>
         <translation>Valami hiba történt</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6850"/>
-        <location filename="../src/app/app.cpp" line="6853"/>
+        <location filename="../src/app/app.cpp" line="6895"/>
+        <location filename="../src/app/app.cpp" line="6898"/>
         <source>New version installed</source>
         <comment>update hint text</comment>
         <translation>Új verzió telepítve</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6858"/>
+        <location filename="../src/app/app.cpp" line="6903"/>
         <source>Installed</source>
         <comment>disabled installation button text</comment>
         <translation>Telepítve</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6861"/>
+        <location filename="../src/app/app.cpp" line="6906"/>
         <source>Update installed</source>
         <comment>popup window title</comment>
         <translation>Frissítés telepítve</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6862"/>
+        <location filename="../src/app/app.cpp" line="6907"/>
         <source>Restart</source>
         <comment>button text: restart the app after update installation</comment>
         <translation>Újraindítás</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6888"/>
+        <location filename="../src/app/app.cpp" line="6933"/>
         <source>&lt;p&gt;&lt;b&gt;Updated to version {version}.&lt;/b&gt;&lt;/p&gt;
 &lt;p&gt;Restart the application to run the newest version.&lt;/p&gt;</source>
         <comment>update installed popup: preserve the HTML</comment>
@@ -659,32 +665,32 @@
 &lt;p&gt;A frissítés befejezéséhez indítsd újra az alkalmazást.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6929"/>
+        <location filename="../src/app/app.cpp" line="6974"/>
         <source>Error: Installation failed</source>
         <comment>update error hint</comment>
         <translation>Hiba: a telepítés sikertelen</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6954"/>
+        <location filename="../src/app/app.cpp" line="6999"/>
         <source>Report this problem</source>
         <comment>tray menu button</comment>
         <translation>Hiba jelentése</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6964"/>
-        <location filename="../src/app/app.cpp" line="6967"/>
+        <location filename="../src/app/app.cpp" line="7009"/>
+        <location filename="../src/app/app.cpp" line="7012"/>
         <source>Update installation failed</source>
         <comment>update error hint</comment>
         <translation>Frissítés telepítése sikertelen</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6972"/>
+        <location filename="../src/app/app.cpp" line="7017"/>
         <source>Error</source>
         <comment>disabled popup install button error text, keep it short</comment>
         <translation>Hiba</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6980"/>
+        <location filename="../src/app/app.cpp" line="7025"/>
         <source>&lt;p&gt;An error occurred while installing the update:&lt;/p&gt;
 &lt;p&gt;{error_message}&lt;/p&gt;</source>
         <comment>update error popup</comment>
@@ -692,19 +698,19 @@
 &lt;p&gt;{error_message}&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="6985"/>
+        <location filename="../src/app/app.cpp" line="7030"/>
         <source>Download manually</source>
         <comment>popup button</comment>
         <translation>Letöltés manuálisan</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="7205"/>
+        <location filename="../src/app/app.cpp" line="7250"/>
         <source>Feel free to join our Discord server! Meet other users, make suggestions and stay up to date. Click here or in the Help menu to join.</source>
         <comment>desktop notification</comment>
         <translation>Csatlakozz a Discord szerverünkre! Találkozz a többi felhasználóval és maradj naprakész. Kattints ide, vagy a Segítség menüben a csatlakozáshoz.</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="7233"/>
+        <location filename="../src/app/app.cpp" line="7278"/>
         <source>Do you like {app_name}?
 You can support the development with a donation. Click here or in the tray menu for more info.</source>
         <comment>desktop notification</comment>
@@ -712,118 +718,118 @@ You can support the development with a donation. Click here or in the tray menu 
 Támogathatod a fejlesztést adománnyal. Kattints ide vagy a tálca menüben a további információkért.</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="7802"/>
+        <location filename="../src/app/app.cpp" line="7848"/>
         <source>Do not show this again</source>
         <comment>checkbox: do not show this popup again</comment>
         <translation>Ne mutasd újra</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="8048"/>
+        <location filename="../src/app/app.cpp" line="8094"/>
         <source>Update available</source>
         <comment>new version available popup title</comment>
         <translation>Frissítés elérhető</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="8049"/>
+        <location filename="../src/app/app.cpp" line="8095"/>
         <source>&lt;p&gt;&lt;b&gt;A new {app_name} version is available.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Read the changelog below to see what&apos;s new.&lt;/p&gt;</source>
         <comment>update available changelog popup</comment>
         <translation>&lt;p&gt;&lt;b&gt;Új {app_name} verzió érhető el.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Olvasd el a Változások listáját alább, hogy megtudd mik az újdonságok.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="8065"/>
+        <location filename="../src/app/app.cpp" line="8111"/>
         <source>Try again</source>
         <comment>button: update not installed, retry</comment>
         <translation>Próbáld újra</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="8071"/>
+        <location filename="../src/app/app.cpp" line="8117"/>
         <source>Download</source>
         <comment>popup button</comment>
         <translation>Letöltés</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="8082"/>
+        <location filename="../src/app/app.cpp" line="8128"/>
         <source>New version installed</source>
         <comment>changelog popup: changelog caption after a new version is installed</comment>
         <translation>Új verzió telepítve</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="8088"/>
+        <location filename="../src/app/app.cpp" line="8134"/>
         <source>What&apos;s new?</source>
         <comment>new version launched popup title</comment>
         <translation>Mi az újdonság?</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="8095"/>
+        <location filename="../src/app/app.cpp" line="8141"/>
         <source>Got it</source>
         <comment>button: confirm installation of a new version</comment>
         <translation>Rendben</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="8097"/>
+        <location filename="../src/app/app.cpp" line="8143"/>
         <source>This is only shown when a new version is launched.</source>
         <comment>popup hint</comment>
         <translation>Ez csak akkor jelenik meg, amikor egy új verzióra frissítesz.</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="8108"/>
+        <location filename="../src/app/app.cpp" line="8154"/>
         <source>Changelog</source>
         <comment>changelog window title</comment>
         <translation>Változások listája</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="8131"/>
+        <location filename="../src/app/app.cpp" line="8177"/>
         <source>First launch</source>
         <comment>first launch popup window title</comment>
         <translation>Első indítás</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="8136"/>
+        <location filename="../src/app/app.cpp" line="8182"/>
         <source>&lt;p&gt;&lt;b&gt;Click the icon in the tray menu to open the controls.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;{app_name} runs in the background and can always be accessed this way. You can control which media players are shared in your status and what your status looks like.&lt;/p&gt;</source>
         <translation>&lt;p&gt;&lt;b&gt;Kattints a tálca menüben lévő ikonra a vezérlők megnyitásához.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;A {app_name} a háttérben fut és így mindig elérhető. Beállíthatod, hogy mely médialejátszók legyenek megosztva és hogyan nézzen ki az állapotod.&lt;/p&gt;</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="8169"/>
+        <location filename="../src/app/app.cpp" line="8215"/>
         <source>Got it!</source>
         <comment>button: first launch confirmation. this should sound excited! the user is using Music Presence for the very first time!</comment>
         <translation>Csapjunk bele!</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="8280"/>
+        <location filename="../src/app/app.cpp" line="8326"/>
         <source>Version {version}</source>
         <comment>application version information</comment>
         <translation>Verzió {version}</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="8286"/>
+        <location filename="../src/app/app.cpp" line="8332"/>
         <source>License</source>
         <comment>about window: legal term, license to use the software, opens LICENSE.txt</comment>
         <translation>Licensz</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="8289"/>
+        <location filename="../src/app/app.cpp" line="8335"/>
         <source>Privacy Notice</source>
         <comment>about window: legal term, opens the privacy policy</comment>
         <translation>Adatvédelmi tájékoztató</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="8292"/>
+        <location filename="../src/app/app.cpp" line="8338"/>
         <source>Report an issue</source>
         <comment>about window: opens github issues to report an issue</comment>
         <translation>Probléma jelentése</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="8295"/>
+        <location filename="../src/app/app.cpp" line="8341"/>
         <source>Do you like {app_name}? &lt;a {attributes}&gt;Support development with a donation&lt;/a&gt;</source>
         <translation>Tetszik a {app_name}? &lt;a {attributes}&gt;Támogasd a fejlesztést adománnyal&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="8303"/>
+        <location filename="../src/app/app.cpp" line="8349"/>
         <source>Wanna help in other ways? &lt;a {attributes}&gt;Get involved!&lt;/a&gt;</source>
         <translation>Máshogy segítenél? &lt;a {attributes}&gt;Beszéljünk!&lt;/a&gt;</translation>
     </message>
     <message>
-        <location filename="../src/app/app.cpp" line="8311"/>
+        <location filename="../src/app/app.cpp" line="8357"/>
         <source>Thanks to everyone who helped translate the app:</source>
         <comment>about window: the names of all translators come after this</comment>
         <translation>Köszönet mindenkinek, akik segítettek az alkalmazás fordításában:</translation>
@@ -853,63 +859,64 @@ Támogathatod a fejlesztést adománnyal. Kattints ide vagy a tálca menüben a 
 <context>
     <name>SettingsWindow</name>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="542"/>
+        <location filename="../src/app/settings/window.cpp" line="546"/>
         <source>Check for updates</source>
         <comment>general settings action</comment>
         <translation>Frissítések keresése</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="320"/>
+        <location filename="../src/app/settings/window.cpp" line="324"/>
         <source>Settings</source>
         <translation>Beállítások</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="689"/>
+        <location filename="../src/app/settings/window.cpp" line="697"/>
         <source>General</source>
         <comment>settings category</comment>
         <translation>Általános</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="692"/>
+        <location filename="../src/app/settings/window.cpp" line="700"/>
         <source>Discord</source>
         <comment>settings category</comment>
         <translation>Discord</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="720"/>
-        <location filename="../src/app/settings/window.cpp" line="2743"/>
-        <location filename="../src/app/settings/window.cpp" line="2941"/>
+        <location filename="../src/app/settings/window.cpp" line="728"/>
+        <location filename="../src/app/settings/window.cpp" line="3178"/>
+        <location filename="../src/app/settings/window.cpp" line="3208"/>
+        <location filename="../src/app/settings/window.cpp" line="3407"/>
         <source>Services</source>
         <comment>settings category</comment>
         <translation>Szolgáltatások</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="693"/>
+        <location filename="../src/app/settings/window.cpp" line="701"/>
         <source>Advanced</source>
         <comment>settings category</comment>
         <translation>Fejlett</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="690"/>
+        <location filename="../src/app/settings/window.cpp" line="698"/>
         <source>Metadata</source>
         <comment>settings category</comment>
         <translation>Metaadatok</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="701"/>
-        <location filename="../src/app/settings/window.cpp" line="8296"/>
+        <location filename="../src/app/settings/window.cpp" line="709"/>
+        <location filename="../src/app/settings/window.cpp" line="9108"/>
         <source>News</source>
         <comment>settings category</comment>
         <translation>Hirek</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="710"/>
+        <location filename="../src/app/settings/window.cpp" line="718"/>
         <source>Edits</source>
         <comment>subcategory of the &quot;Metadata&quot; settings category. this category is for managing edits/modifications to metadata of songs</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="719"/>
+        <location filename="../src/app/settings/window.cpp" line="727"/>
         <source>Appearance</source>
         <comment>subcategory of the &quot;Discord&quot; settings category</comment>
         <translation>Megjelenés</translation>
@@ -920,173 +927,173 @@ Támogathatod a fejlesztést adománnyal. Kattints ide vagy a tálca menüben a 
         <translation type="vanished">Metaadatok</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="874"/>
+        <location filename="../src/app/settings/window.cpp" line="882"/>
         <source>Language / {language}</source>
         <comment>language setting: translate to the left of the slash, the right side contains the English version</comment>
         <translation>Nyelv / {language}</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="888"/>
+        <location filename="../src/app/settings/window.cpp" line="896"/>
         <source>Help with translating</source>
         <comment>opens the translation guide</comment>
         <translation>Segíts a fordításban</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="893"/>
+        <location filename="../src/app/settings/window.cpp" line="901"/>
         <source>Apply</source>
         <comment>apply changes to a setting</comment>
         <translation>Alkalmazni</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="902"/>
+        <location filename="../src/app/settings/window.cpp" line="910"/>
         <source>System language</source>
         <comment>language setting</comment>
         <translation>Rendszer nyelve</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1084"/>
+        <location filename="../src/app/settings/window.cpp" line="1088"/>
         <source>Appearance</source>
         <comment>general setting group for the appearance of the app</comment>
         <translation>Megjelenés</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1093"/>
+        <location filename="../src/app/settings/window.cpp" line="1097"/>
         <source>Tray icon theme</source>
         <comment>Setting for selecting the theme of the tray icon</comment>
         <translation>Tálca ikon téma</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1103"/>
-        <location filename="../src/app/settings/window.cpp" line="1147"/>
+        <location filename="../src/app/settings/window.cpp" line="1107"/>
+        <location filename="../src/app/settings/window.cpp" line="1151"/>
         <source>System theme</source>
         <comment>Option to use the system theme for the app theme</comment>
         <translation>Rendszer téma</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1105"/>
-        <location filename="../src/app/settings/window.cpp" line="1149"/>
+        <location filename="../src/app/settings/window.cpp" line="1109"/>
+        <location filename="../src/app/settings/window.cpp" line="1153"/>
         <source>Light</source>
         <comment>Option to use a light app theme</comment>
         <translation>Fényes</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1107"/>
-        <location filename="../src/app/settings/window.cpp" line="1150"/>
+        <location filename="../src/app/settings/window.cpp" line="1111"/>
+        <location filename="../src/app/settings/window.cpp" line="1154"/>
         <source>Dark</source>
         <comment>Option to use a dark app theme</comment>
         <translation>sötét</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1139"/>
+        <location filename="../src/app/settings/window.cpp" line="1143"/>
         <source>App theme</source>
         <comment>Setting for selecting the theme of the app</comment>
         <translation>App tema</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1194"/>
+        <location filename="../src/app/settings/window.cpp" line="1198"/>
         <source>To exit the application, when the menu bar icon is hidden, click &quot;{exit_category_name}&quot; in the sidebar.</source>
         <translation>Az alkalmazásból való kilépéshez, amikor a menüsor ikonja rejtett, kattintson a &quot;{exit_category_name}&quot; az oldalsávban.</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1199"/>
+        <location filename="../src/app/settings/window.cpp" line="1203"/>
         <source>To exit the application, when the tray icon is hidden, click &quot;{exit_category_name}&quot; in the sidebar.</source>
         <translation>Az alkalmazásból való kilépéshez, amikor a tálca ikonja rejtett, kattintson a &quot;{exit_category_name}&quot; az oldalsávban.</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1336"/>
+        <location filename="../src/app/settings/window.cpp" line="1340"/>
         <source>Open the settings when the app is launched again</source>
         <comment>general setting: open the settings window, when the app is already running and it is launched again</comment>
         <translation>Nyissa meg a beállításokat, amikor az alkalmazás újraindul</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1392"/>
+        <location filename="../src/app/settings/window.cpp" line="1396"/>
         <source>Always open the last used settings category</source>
         <comment>general setting: open the settings category that was used the last time the settings window was opened</comment>
         <translation>Mindig nyissa meg az utoljára használt beállítások kategóriáját</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1445"/>
+        <location filename="../src/app/settings/window.cpp" line="1449"/>
         <source>Windows settings</source>
         <comment>general setting group for settings specific to the Windows operating system</comment>
         <translation>Windows beállítások</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1451"/>
+        <location filename="../src/app/settings/window.cpp" line="1455"/>
         <source>Start {app_name} at login</source>
         <comment>general setting</comment>
         <translation type="unfinished">{app_name} megnyitása a gép indulásakor</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1473"/>
+        <location filename="../src/app/settings/window.cpp" line="1477"/>
         <source>Updates</source>
         <comment>general setting group for app updates</comment>
         <translation>Frissítések</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1479"/>
+        <location filename="../src/app/settings/window.cpp" line="1483"/>
         <source>Install updates automatically</source>
         <comment>general setting</comment>
         <translation>Frissítések automatikus telepítése</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1494"/>
+        <location filename="../src/app/settings/window.cpp" line="1498"/>
         <source>Notify when a new version is available</source>
         <comment>general setting: show a popup when a new version is available</comment>
         <translation type="unfinished">Figyelmeztetés, ha új verzió elérhető</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1511"/>
+        <location filename="../src/app/settings/window.cpp" line="1515"/>
         <source>See what&apos;s new when launching a new version</source>
         <comment>general setting: show a popup when a new version is launched</comment>
         <translation>Újdonságok mutatása frissítés után</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1537"/>
+        <location filename="../src/app/settings/window.cpp" line="1541"/>
         <source>Checking for updates...</source>
         <comment>general settings: status text while waiting for the update check</comment>
         <translation>Frissítések keresése...</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1546"/>
+        <location filename="../src/app/settings/window.cpp" line="1550"/>
         <source>View changelog</source>
         <comment>general settings: opens the changelog popup</comment>
         <translation>Frissítési jegyzetek megtekintése</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1566"/>
+        <location filename="../src/app/settings/window.cpp" line="1570"/>
         <source>News</source>
         <comment>general setting group for app news</comment>
         <translation>Hirek</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1569"/>
+        <location filename="../src/app/settings/window.cpp" line="1573"/>
         <source>Notify about news from the developer</source>
         <comment>general setting: show a popup when there are news from the developer</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1631"/>
+        <location filename="../src/app/settings/window.cpp" line="1635"/>
         <source>View the latest news</source>
         <comment>general settings: opens a popup with the latest news</comment>
         <translation>A legújabb hírek megtekintése</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1699"/>
-        <location filename="../src/app/settings/window.cpp" line="1764"/>
-        <location filename="../src/app/settings/window.cpp" line="1890"/>
-        <location filename="../src/app/settings/window.cpp" line="3785"/>
+        <location filename="../src/app/settings/window.cpp" line="1837"/>
+        <location filename="../src/app/settings/window.cpp" line="1902"/>
+        <location filename="../src/app/settings/window.cpp" line="2028"/>
+        <location filename="../src/app/settings/window.cpp" line="4325"/>
         <source>Reset</source>
         <comment>reset an overridden setting</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2067"/>
+        <location filename="../src/app/settings/window.cpp" line="2209"/>
         <source>Individual settings</source>
         <comment>individual settings for a media player</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2070"/>
+        <location filename="../src/app/settings/window.cpp" line="2212"/>
         <source>Always show &quot;{podcast_activity_name}&quot; when listening to podcasts</source>
         <comment>setting: always share podcasts as &quot;Listening to a Podcast&quot;</comment>
         <translation type="unfinished">Podcast mutatása így: &quot;{podcast_activity_name}&quot;</translation>
@@ -1097,13 +1104,13 @@ Támogathatod a fejlesztést adománnyal. Kattints ide vagy a tálca menüben a 
         <translation type="obsolete">Próbálja kiszűrni a hirdetéseket</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2077"/>
+        <location filename="../src/app/settings/window.cpp" line="2219"/>
         <source>Only show podcasts in your status</source>
         <comment>setting for spotify: share podcasts, but not any music</comment>
         <translation type="unfinished">Csak podcast-ek mutatása a státuszodban</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2083"/>
+        <location filename="../src/app/settings/window.cpp" line="2233"/>
         <source>Never show podcasts</source>
         <comment>setting for spotify: share music, but not any podcasts</comment>
         <translation type="unfinished"></translation>
@@ -1114,106 +1121,106 @@ Támogathatod a fejlesztést adománnyal. Kattints ide vagy a tálca menüben a 
         <translation type="obsolete">Előadó és album név szétválasztása</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2120"/>
+        <location filename="../src/app/settings/window.cpp" line="2270"/>
         <source>Display as &quot;{player_name}&quot;</source>
         <comment>allows to display a media player with a different name, e.g. displaying &quot;Spotube&quot; as &quot;Spotify&quot; in the status</comment>
         <translation type="unfinished">Megjelenítés mint &quot;{player_name}&quot;</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2206"/>
+        <location filename="../src/app/settings/window.cpp" line="2412"/>
         <source>To display custom text, go to {discord_developer_portal_url} and click on &quot;{new_application_button_name}&quot;. Then enter the desired name and click on &quot;{create_button_name}&quot;. On the new page that opened, look for &quot;{application_id_section_name}&quot;, then copy the number that is displayed and paste it into the field above.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2277"/>
-        <location filename="../src/app/settings/window.cpp" line="2339"/>
+        <location filename="../src/app/settings/window.cpp" line="2488"/>
+        <location filename="../src/app/settings/window.cpp" line="2598"/>
         <source>Custom</source>
         <comment>Display text type: Shows custom text after e.g. &quot;Listening to&quot;</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2432"/>
+        <location filename="../src/app/settings/window.cpp" line="2692"/>
         <source>Application ID</source>
         <comment>discord appearance setting group: a custom Discord application ID to use for the Discord status</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2451"/>
+        <location filename="../src/app/settings/window.cpp" line="2711"/>
         <source>Automatic</source>
         <comment>placeholder text for the &quot;Application ID&quot; setting, which allows the user to enter a custom Discord application ID. this text is shown when the application ID is selected automatically by Music Presence, which is the default</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2477"/>
-        <location filename="../src/app/settings/window.cpp" line="2520"/>
-        <location filename="../src/app/settings/window.cpp" line="3249"/>
+        <location filename="../src/app/settings/window.cpp" line="2737"/>
+        <location filename="../src/app/settings/window.cpp" line="2780"/>
+        <location filename="../src/app/settings/window.cpp" line="3770"/>
         <source>Invalid</source>
         <comment>The entered text is invalid or contains errors</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2482"/>
-        <location filename="../src/app/settings/window.cpp" line="3237"/>
+        <location filename="../src/app/settings/window.cpp" line="2742"/>
+        <location filename="../src/app/settings/window.cpp" line="3758"/>
         <source>&quot;{quoted_text}&quot;</source>
         <comment>Text in quotes</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2496"/>
+        <location filename="../src/app/settings/window.cpp" line="2756"/>
         <source>Checking...</source>
         <comment>In the process of validating user input</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="3213"/>
+        <location filename="../src/app/settings/window.cpp" line="3734"/>
         <source>Network error</source>
         <comment>A request to an external server failed due to a network error</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="3245"/>
+        <location filename="../src/app/settings/window.cpp" line="3766"/>
         <source>Error</source>
         <comment>An error occurred</comment>
         <translation type="unfinished">Hiba</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="3253"/>
+        <location filename="../src/app/settings/window.cpp" line="3774"/>
         <source>Request failed</source>
         <comment>A request to an external server has failed</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="3662"/>
+        <location filename="../src/app/settings/window.cpp" line="4202"/>
         <source>Toggle presence per Discord user</source>
         <comment>discord settings group: overview over all media players and their enabled state</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="3901"/>
+        <location filename="../src/app/settings/window.cpp" line="4441"/>
         <source>Switch to AppleScript when an error occurs</source>
         <comment>services setting</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="3904"/>
+        <location filename="../src/app/settings/window.cpp" line="4444"/>
         <source>It can happen that the native system interface stops working with the next macOS update. Enable this option to automatically switch to AppleScript then.</source>
         <comment>media detection explanation: please use the same translations that were used for &quot;Use native system interfaces&quot; and &quot;Use AppleScript automation&quot;</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4095"/>
+        <location filename="../src/app/settings/window.cpp" line="4915"/>
         <source>Get additional artists</source>
         <comment>music API configuration setting: gets all artists for a song, not just the main one. this is useful when media players  or streaming services only report the main artist (most do)</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4106"/>
+        <location filename="../src/app/settings/window.cpp" line="4926"/>
         <source>Get animated album covers (experimental)</source>
         <comment>music API configuration setting: enables animated album covers. this is experimental/beta and can stop working in the future or not work reliably</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4121"/>
+        <location filename="../src/app/settings/window.cpp" line="4941"/>
         <source>Send your country code</source>
         <comment>music API configuration setting: this sends the user&apos;s country code, e.g. &apos;US&apos;, to music APIs for localized search results</comment>
         <translation type="unfinished"></translation>
@@ -1229,19 +1236,19 @@ Támogathatod a fejlesztést adománnyal. Kattints ide vagy a tálca menüben a 
         <translation type="obsolete">Státuszod mutatása, mint &quot;{playing_activity_label}&quot; tevékenység</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2632"/>
+        <location filename="../src/app/settings/window.cpp" line="2945"/>
         <source>Show the album name when the artist is missing</source>
         <comment>miscellaneous setting</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2643"/>
+        <location filename="../src/app/settings/window.cpp" line="2961"/>
         <source>Do not show any song information</source>
         <comment>appearance setting: whether to hide all song information</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2760"/>
+        <location filename="../src/app/settings/window.cpp" line="3226"/>
         <source>Buttons</source>
         <comment>discord appearance setting group for buttons in the status</comment>
         <translation type="unfinished"></translation>
@@ -1252,498 +1259,613 @@ Támogathatod a fejlesztést adománnyal. Kattints ide vagy a tálca menüben a 
         <translation type="obsolete">&quot;{branding_text}&quot; mutatása a tevékenységnél</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2565"/>
+        <location filename="../src/app/settings/window.cpp" line="2825"/>
         <source>Song information</source>
         <comment>discord appearance setting group</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="676"/>
+        <location filename="../src/app/settings/window.cpp" line="684"/>
         <source>Exit</source>
         <comment>special settings category to exit the application, in case the tray icon is hidden and exiting is otherwise not possible</comment>
         <translation type="unfinished">Kilépés</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="691"/>
+        <location filename="../src/app/settings/window.cpp" line="699"/>
         <source>Scrobbling</source>
         <comment>settings category</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="694"/>
+        <location filename="../src/app/settings/window.cpp" line="702"/>
         <source>Donate</source>
         <comment>settings category</comment>
         <translation type="unfinished">Adományozás</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="728"/>
+        <location filename="../src/app/settings/window.cpp" line="736"/>
         <source>Accounts</source>
         <comment>subcategory of the &quot;Scrobbling&quot; settings category</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="731"/>
+        <location filename="../src/app/settings/window.cpp" line="739"/>
         <source>Players</source>
         <comment>subcategory of the &quot;Scrobbling&quot; settings category</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="734"/>
+        <location filename="../src/app/settings/window.cpp" line="742"/>
         <source>Configuration</source>
         <comment>subcategory of the &quot;Scrobbling&quot; settings category</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1091"/>
+        <location filename="../src/app/settings/window.cpp" line="1095"/>
         <source>Menu bar icon theme</source>
         <comment>Setting for selecting the theme of the icon in the menu bar (Mac)</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1182"/>
+        <location filename="../src/app/settings/window.cpp" line="1186"/>
         <source>Interaction</source>
         <comment>general settings group for controlling how the user interacts with the app</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1256"/>
+        <location filename="../src/app/settings/window.cpp" line="1260"/>
         <source>Show the app icon in the menu bar</source>
         <comment>general setting: show or hide the tray icon in the menu bar at the top of the screen (Mac)</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1260"/>
+        <location filename="../src/app/settings/window.cpp" line="1264"/>
         <source>Show the app icon in the task bar</source>
         <comment>general setting: show or hide the tray icon in the task bar (Windows)</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1264"/>
+        <location filename="../src/app/settings/window.cpp" line="1268"/>
         <source>Show the app icon in the system tray</source>
         <comment>general setting: show or hide the tray icon in the system tray</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1371"/>
+        <location filename="../src/app/settings/window.cpp" line="1375"/>
         <source>Open the settings by left-clicking the tray icon</source>
         <comment>general setting: open the settings window by left-clicking the tray icon</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1415"/>
+        <location filename="../src/app/settings/window.cpp" line="1419"/>
         <source>Show the welcome page when opening the settings</source>
         <comment>general setting: whether to show the welcome page with an introduction to the app when opening the settings</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="1626"/>
+        <location filename="../src/app/settings/window.cpp" line="1630"/>
         <source>News pop-ups are only shown at the start of the app and never while you are using it. Leave notifications enabled, so you&apos;re always up-to-date on recent developments.</source>
         <comment>explanation of the settings for app news</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2257"/>
+        <location filename="../src/app/settings/window.cpp" line="2466"/>
         <source>Display text</source>
         <comment>discord appearance setting group: determines the display text after e.g. &quot;Listening to&quot;</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2261"/>
-        <location filename="../src/app/settings/window.cpp" line="2331"/>
+        <location filename="../src/app/settings/window.cpp" line="2470"/>
+        <location filename="../src/app/settings/window.cpp" line="2590"/>
         <source>Player name</source>
         <comment>Display text type: Shows the player name after e.g. &quot;Listening to&quot;</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2265"/>
+        <location filename="../src/app/settings/window.cpp" line="2478"/>
         <source>Artist line</source>
         <comment>Display text type: Shows the line that contains the artist after e.g. &quot;Listening to&quot;</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2269"/>
+        <location filename="../src/app/settings/window.cpp" line="2474"/>
         <source>Title line</source>
         <comment>Display text type: Shows the line that contains the media title after e.g. &quot;Listening to&quot;</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2273"/>
-        <location filename="../src/app/settings/window.cpp" line="2335"/>
+        <location filename="../src/app/settings/window.cpp" line="2484"/>
+        <location filename="../src/app/settings/window.cpp" line="2594"/>
         <source>Media type</source>
         <comment>Display text type: Shows the media type, e.g. &quot;Music&quot;, after e.g. &quot;Listening to&quot;</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2325"/>
+        <location filename="../src/app/settings/window.cpp" line="2584"/>
         <source>Profile display text</source>
         <comment>discord appearance setting group: determines the display text after e.g. &quot;Listening to&quot; in the user&apos;s profile card, which is separate of the display text under the name of the user</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2568"/>
+        <location filename="../src/app/settings/window.cpp" line="2828"/>
         <source>Show the song title and artist on a single line</source>
         <comment>appearance setting</comment>
         <translation type="unfinished">Mutassa egy sorban a dal címét és előadóját</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2584"/>
+        <location filename="../src/app/settings/window.cpp" line="2848"/>
         <source>Show the artist and album on a single line</source>
         <comment>appearance setting</comment>
         <translation type="unfinished">Mutassa egy sorban a dal előadóját és az albumot</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2602"/>
+        <location filename="../src/app/settings/window.cpp" line="2868"/>
         <source>Swap the order of the song title and artist</source>
         <comment>appearance setting</comment>
         <translation type="unfinished">Dal címe és az előadó sorrend felcserélése</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2607"/>
+        <location filename="../src/app/settings/window.cpp" line="2873"/>
         <source>Prefix the artist name with &quot;{prefix}&quot;</source>
         <comment>appearance: whether to prefix the artist name with &quot;by&quot;</comment>
         <translation type="unfinished">&quot;{prefix}&quot; előtag mutatása az előadóhoz</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2614"/>
+        <location filename="../src/app/settings/window.cpp" line="2880"/>
         <source>Prefix the album name with &quot;{prefix}&quot;</source>
         <comment>appearance: whether to prefix the album name with &quot;on&quot;</comment>
         <translation type="unfinished">&quot;{prefix}&quot; előtag mutatása az album nevéhez</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2620"/>
+        <location filename="../src/app/settings/window.cpp" line="2933"/>
         <source>Show the album name</source>
         <comment>appearance setting</comment>
         <translation type="unfinished">Album nevének mutatása</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2637"/>
+        <location filename="../src/app/settings/window.cpp" line="2955"/>
         <source>Show playback information</source>
         <comment>appearance setting: whether to show a live playback position and the song duration</comment>
         <translation type="unfinished">Lejátszási információk mutatása</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2648"/>
+        <location filename="../src/app/settings/window.cpp" line="2966"/>
         <source>Paused media</source>
         <comment>discord appearance setting group</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2651"/>
+        <location filename="../src/app/settings/window.cpp" line="2969"/>
         <source>Show paused media in your status</source>
         <comment>appearance setting</comment>
         <translation type="unfinished">Szüneteltetett média megjelenítése a státuszodban</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2655"/>
+        <location filename="../src/app/settings/window.cpp" line="3158"/>
         <source>Show a paused icon when music is paused</source>
         <comment>appearance setting</comment>
         <translation type="unfinished">Szünet ikon mutatása, ha a zene szüneteltetve van</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2659"/>
+        <location filename="../src/app/settings/window.cpp" line="3122"/>
         <source>Freeze the progress bar for paused media</source>
         <comment>appearance: whether to show a progress bar that doesn&apos;t change for paused media</comment>
         <translation type="unfinished">Folyamatjelző befagyasztása, ha a média szünetel</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2673"/>
+        <location filename="../src/app/settings/window.cpp" line="3136"/>
         <source>Show for how long media is paused</source>
         <comment>appearance: whether to show a timer in the status that counts how long the media has been paused</comment>
         <translation type="unfinished">Mutassa mennyi ideig van szüneteltetve a média</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2687"/>
-        <source>Offline players</source>
-        <comment>discord appearance setting group for offline media players only, i.e. players that are not streaming services</comment>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../src/app/settings/window.cpp" line="2697"/>
+        <location filename="../src/app/settings/window.cpp" line="3154"/>
         <source>Show a playing icon when music is playing</source>
         <comment>appearance setting</comment>
         <translation type="unfinished">Lejátszás ikon mutatása, amikor zenét hallgatsz</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2707"/>
+        <location filename="../src/app/settings/window.cpp" line="3162"/>
         <source>Show the logo of the media player</source>
         <comment>appearance setting</comment>
         <translation type="unfinished">A médialejátszó logójának mutatása</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2716"/>
-        <source>These settings do not apply to streaming services</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../src/app/settings/window.cpp" line="2766"/>
+        <location filename="../src/app/settings/window.cpp" line="3232"/>
         <source>Custom button link</source>
         <comment>discord appearance setting group: the text for a custom button to show in the Discord status</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2989"/>
+        <location filename="../src/app/settings/window.cpp" line="3519"/>
         <source>Media player logo</source>
         <comment>Placeholder image: The logo of the media player</comment>
         <translation type="unfinished">Médialejátszó logója</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2992"/>
+        <location filename="../src/app/settings/window.cpp" line="3522"/>
         <source>Music note</source>
         <comment>Placeholder image: A music note</comment>
         <translation type="unfinished">Hangjegy</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2995"/>
+        <location filename="../src/app/settings/window.cpp" line="3525"/>
         <source>Playback state</source>
         <comment>Placeholder image: The playback state of the song shown as a playing or paused icon</comment>
         <translation type="unfinished">Lejátszás állapota</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2999"/>
+        <location filename="../src/app/settings/window.cpp" line="3529"/>
         <source>CD</source>
         <comment>Placeholder image: An image of a physical CD (Compact Disc)</comment>
         <translation type="unfinished">CD</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="3005"/>
+        <location filename="../src/app/settings/window.cpp" line="3535"/>
         <source>{app_name} logo</source>
         <comment>Placeholder image: The Music Presence logo</comment>
         <translation type="unfinished">{app_name} logó</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="3012"/>
+        <location filename="../src/app/settings/window.cpp" line="3450"/>
         <source>Miscellaneous</source>
         <comment>discord appearance setting group for miscellaneous settings</comment>
         <translation type="unfinished">Egyéb</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="3016"/>
+        <location filename="../src/app/settings/window.cpp" line="3541"/>
         <source>Placeholder for missing cover images</source>
         <comment>setting for placeholder images when there is no cover image</comment>
         <translation type="unfinished">Helyettesítő kép beállítása hiányzó borítóképekhez</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="3080"/>
+        <location filename="../src/app/settings/window.cpp" line="3601"/>
         <source>Reset all</source>
         <comment>resets all player-specific settings from the discord appearance settings</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="3095"/>
+        <location filename="../src/app/settings/window.cpp" line="3616"/>
         <source>Remove player</source>
         <comment>removes a tab for player-specific settings from the discord appearance settings</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="383"/>
-        <location filename="../src/app/settings/window.cpp" line="3929"/>
+        <location filename="../src/app/settings/window.cpp" line="387"/>
+        <location filename="../src/app/settings/window.cpp" line="4558"/>
         <source>Upload cover images from media players</source>
         <comment>services setting</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="332"/>
+        <location filename="../src/app/settings/window.cpp" line="336"/>
         <source>Import your scrobbling license</source>
         <comment>Scrobbling: Text that is shown when dragging a scrobbling license file into the settings window to import it</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="335"/>
+        <location filename="../src/app/settings/window.cpp" line="339"/>
         <source>Drop your license file in this window to import it.</source>
         <comment>Scrobbling: Text that is shown when dragging a scrobbling license file into the settings window to import it</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="688"/>
+        <location filename="../src/app/settings/window.cpp" line="696"/>
         <source>Welcome</source>
         <comment>settings category</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="717"/>
+        <location filename="../src/app/settings/window.cpp" line="725"/>
         <source>Settings</source>
         <comment>subcategory of the &quot;Discord&quot; settings category</comment>
         <translation type="unfinished">Beállítások</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="737"/>
+        <location filename="../src/app/settings/window.cpp" line="745"/>
         <source>Artists</source>
         <comment>subcategory of the &quot;Scrobbling&quot; settings category</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="740"/>
+        <location filename="../src/app/settings/window.cpp" line="748"/>
         <source>License</source>
         <comment>subcategory of the &quot;Scrobbling&quot; settings category</comment>
         <translation type="unfinished">Licensz</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2142"/>
-        <location filename="../src/app/settings/window.cpp" line="3431"/>
+        <location filename="../src/app/settings/window.cpp" line="1802"/>
+        <source>{hours} hours</source>
+        <comment>A number of hours, plural version. Keep as short as possible due to limited space</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/app/settings/window.cpp" line="1811"/>
+        <source>{hour} hour</source>
+        <comment>A number of hours, singular version. Keep as short as possible due to limited space</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/app/settings/window.cpp" line="2292"/>
+        <location filename="../src/app/settings/window.cpp" line="3971"/>
         <source>Presence</source>
         <comment>discord appearance setting group</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2144"/>
+        <location filename="../src/app/settings/window.cpp" line="2294"/>
         <source>{type} / Listening to …</source>
         <comment>Activity type: IMPORTANT: You MUST use Discord&apos;s translation for this. Check the translation in the Discord app and use it here. Replace any dynamic text with an ellipsis character: … - The {type} is replaced with the English version, so it is recognizable for people who do not use the app in their native language.</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2151"/>
+        <location filename="../src/app/settings/window.cpp" line="2301"/>
         <source>{type} / Watching …</source>
         <comment>Activity type: IMPORTANT: You MUST use Discord&apos;s translation for this. Check the translation in the Discord app and use it here. Replace any dynamic text with an ellipsis character: … - The {type} is replaced with the English version, so it is recognizable for people who do not use the app in their native language.</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2158"/>
+        <location filename="../src/app/settings/window.cpp" line="2308"/>
         <source>{type} / Playing …</source>
         <comment>Activity type: IMPORTANT: You MUST use Discord&apos;s translation for this. Check the translation in the Discord app and use it here. Replace any dynamic text with an ellipsis character: … - The {type} is replaced with the English version, so it is recognizable for people who do not use the app in their native language.</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2175"/>
+        <location filename="../src/app/settings/window.cpp" line="2325"/>
         <source>Activity type</source>
         <comment>which activity type to use, e.g. Listening, Watching or Playing</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2720"/>
-        <location filename="../src/app/settings/window.cpp" line="2949"/>
+        <location filename="../src/app/settings/window.cpp" line="2353"/>
+        <source>Album line</source>
+        <comment>Display text type: Shows the line that contains the album after e.g. &quot;Listening to&quot;</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/app/settings/window.cpp" line="2361"/>
+        <source>The &quot;{album_line}&quot; option is only available, when you configure your presence to show the album name on the first or second line. You can do this e.g. by showing only the album name or by showing the title and artist on a single line. This is due to a Discord limitation.</source>
+        <comment>Explanation text for the &quot;Album line&quot; option of the &quot;Display text&quot; setting</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/app/settings/window.cpp" line="2886"/>
+        <source>Show the title</source>
+        <comment>appearance setting</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/app/settings/window.cpp" line="2903"/>
+        <source>Show the artist name</source>
+        <comment>appearance setting</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/app/settings/window.cpp" line="2950"/>
+        <source>Hide the album name when it matches the title</source>
+        <comment>miscellaneous setting</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/app/settings/window.cpp" line="2973"/>
+        <source>Only show paused media after it played</source>
+        <comment>appearance setting</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/app/settings/window.cpp" line="2977"/>
+        <source>Never show ended media as paused</source>
+        <comment>appearance setting</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/app/settings/window.cpp" line="2999"/>
+        <source>Limit how long paused media is shown</source>
+        <comment>appearance setting</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/app/settings/window.cpp" line="3150"/>
+        <source>Icons</source>
+        <comment>discord appearance setting group for icons shown in the Discord presence</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/app/settings/window.cpp" line="3169"/>
+        <source>The logo of a media player is always shown for playing media, if the respective music API is enabled under {services_panel}, to comply with music API terms.</source>
+        <comment>appearance setting: explanation for media player logos in the status. this only applies to playing media, not paused media</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/app/settings/window.cpp" line="3185"/>
+        <location filename="../src/app/settings/window.cpp" line="3415"/>
         <source>Links</source>
         <comment>discord appearance setting group for clickable links in the status</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2723"/>
-        <location filename="../src/app/settings/window.cpp" line="2944"/>
+        <location filename="../src/app/settings/window.cpp" line="3188"/>
+        <location filename="../src/app/settings/window.cpp" line="3410"/>
         <source>Clicking the title opens the track page</source>
         <comment>appearance setting</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2727"/>
+        <location filename="../src/app/settings/window.cpp" line="3192"/>
         <source>Clicking the artist opens the artist page</source>
         <comment>appearance setting</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2731"/>
+        <location filename="../src/app/settings/window.cpp" line="3196"/>
         <source>Clicking the album opens the album page</source>
         <comment>appearance setting</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2736"/>
+        <location filename="../src/app/settings/window.cpp" line="3201"/>
         <source>This only applies to songs from streaming services, and only if the respective music API is enabled under {services_panel}.</source>
         <comment>appearance setting: explanation for clickable links in the status</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2763"/>
+        <location filename="../src/app/settings/window.cpp" line="3229"/>
         <source>Show a custom button</source>
         <comment>discord appearance setting group: the text for a custom button to show in the Discord status</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2776"/>
+        <location filename="../src/app/settings/window.cpp" line="3242"/>
         <source>Custom text</source>
         <comment>discord appearance setting: Placeholder text for the text box to enter the display text for a custom button</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2838"/>
+        <location filename="../src/app/settings/window.cpp" line="3304"/>
         <source>Invalid URL</source>
         <comment>The entered URL is invalid or contains errors</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2910"/>
+        <location filename="../src/app/settings/window.cpp" line="3376"/>
         <source>Show a button that links to the song</source>
         <comment>whether to show the &quot;Listen to this song&quot; button in the status</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2917"/>
+        <location filename="../src/app/settings/window.cpp" line="3383"/>
         <source>Display the song link button as &quot;{play_on_player}&quot;</source>
         <comment>setting for the &quot;Listen to this song&quot; button text</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2926"/>
+        <location filename="../src/app/settings/window.cpp" line="3392"/>
         <source>Show the &quot;{branding_text}&quot; button</source>
         <comment>appearance: whether to show branding in the status</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="2932"/>
+        <location filename="../src/app/settings/window.cpp" line="3398"/>
         <source>The song link button is only shown for streaming services and only, if the respective music API is enabled under {services_panel}. It is always shown, if &quot;{setting_name}&quot; under {section_name} is disabled, to comply with music API terms.</source>
         <comment>TODO</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="3434"/>
+        <location filename="../src/app/settings/window.cpp" line="3462"/>
+        <source>Default</source>
+        <comment>Status style: The default, unmodified style of the Discord status</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/app/settings/window.cpp" line="3464"/>
+        <source>Lowercase</source>
+        <comment>Status style: All text in the Discord status is displayed in lowercase</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/app/settings/window.cpp" line="3466"/>
+        <source>Uppercase</source>
+        <comment>Status style: All text in the Discord status is displayed in uppercase</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/app/settings/window.cpp" line="3471"/>
+        <source>Choose a style for displayed text</source>
+        <comment>setting for the style of the Discord status that influences how the text is displayed in the presence</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/app/settings/window.cpp" line="3974"/>
         <source>Enable presence</source>
         <comment>discord setting: enable or disable the discord presence</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="3441"/>
+        <location filename="../src/app/settings/window.cpp" line="3981"/>
         <source>Disable all players by default</source>
         <comment>discord setting: ensures that all players are disabled by default and must be enabled explicitly to appear in the status</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="3462"/>
+        <location filename="../src/app/settings/window.cpp" line="4002"/>
         <source>Toggle presence per application</source>
         <comment>discord settings group: overview over all media players and their enabled state</comment>
         <translation type="unfinished">Tevékenység beállítása alkalmazásonként</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="3592"/>
+        <location filename="../src/app/settings/window.cpp" line="4132"/>
         <source>Reset to default</source>
         <comment>reset an overridden setting</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="3839"/>
+        <location filename="../src/app/settings/window.cpp" line="4379"/>
         <source>Media detection</source>
         <comment>advanced setting group: control how media is detected on the device</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="3844"/>
+        <location filename="../src/app/settings/window.cpp" line="4384"/>
         <source>Use native system interfaces</source>
         <comment>media detection: option to use native system APIs/interfaces</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="3867"/>
+        <location filename="../src/app/settings/window.cpp" line="4407"/>
         <source>Use AppleScript automation</source>
         <comment>media detection option</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="3890"/>
+        <location filename="../src/app/settings/window.cpp" line="4430"/>
         <source>AppleScript automation can be more reliable, but only works with Apple Music and Spotify. Using the native system interface works with all media players.</source>
         <comment>media detection explanation: please use the same translations that were used for &quot;Use native system interfaces&quot; and &quot;Use AppleScript automation&quot;</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="3926"/>
+        <location filename="../src/app/settings/window.cpp" line="4455"/>
+        <source>{apple_music} website</source>
+        <comment>advanced setting group for the Apple Music website</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/app/settings/window.cpp" line="4460"/>
+        <source>Fix incorrect playback information</source>
+        <comment>advanced setting to fix incorrect playback information reported by the Apple Music website</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/app/settings/window.cpp" line="4480"/>
+        <source>Also try to fix playback information at startup (inaccurate)</source>
+        <comment>advanced setting to try to fix incorrect playback information reported by the Apple Music website at startup of the app, which is not always possible or very reliable</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/app/settings/window.cpp" line="4505"/>
+        <source>Attempt to filter out {spotify} advertisements</source>
+        <comment>advanced setting to filter out Spotify advertisements</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/app/settings/window.cpp" line="4525"/>
+        <source>Attempt to identify {spotify} podcasts</source>
+        <comment>advanced setting to detect out Spotify podcasts</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/app/settings/window.cpp" line="4555"/>
         <source>Album covers</source>
         <comment>services setting group</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="3939"/>
+        <location filename="../src/app/settings/window.cpp" line="4568"/>
         <source>Don&apos;t spam this. Try again in {amount} seconds</source>
         <comment>cover image from media players checkbox: spam cooldown, amount is always &gt; 1, use the plural form</comment>
         <translation type="unfinished">Ne spammeld. Próbáld újra {amount} másodperc múlva</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="3962"/>
+        <location filename="../src/app/settings/window.cpp" line="4591"/>
         <source>Always use local cover images</source>
         <comment>album covers setting</comment>
         <translation type="unfinished"></translation>
@@ -1754,289 +1876,319 @@ Támogathatod a fejlesztést adománnyal. Kattints ide vagy a tálca menüben a 
         <translation type="obsolete">Külső szolgáltatások</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4074"/>
+        <location filename="../src/app/settings/window.cpp" line="4703"/>
         <source>Use the TIDAL API, when listening to TIDAL</source>
         <comment>services setting</comment>
         <translation type="unfinished">A TIDAL API használata, ha TIDAL-t hallgatsz</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4077"/>
+        <location filename="../src/app/settings/window.cpp" line="4706"/>
         <source>Use the Deezer API, when listening to Deezer</source>
         <comment>services setting</comment>
         <translation type="unfinished">A Deezer API használata, ha Deezer-t hallgatsz</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4013"/>
+        <location filename="../src/app/settings/window.cpp" line="4642"/>
         <source>Use the Spotify API, when listening to Spotify</source>
         <comment>services setting</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4050"/>
+        <location filename="../src/app/settings/window.cpp" line="4679"/>
         <source>Use the Apple Music API, when listening to Apple Music</source>
         <comment>services setting</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4062"/>
+        <location filename="../src/app/settings/window.cpp" line="4691"/>
         <source>Use the iTunes API, when listening to Apple Music</source>
         <comment>services setting</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4083"/>
-        <source>For more information on what data is transmitted to these services and how this data is used, please read the &lt;a {attributes}&gt;Privacy Notice&lt;/a&gt;.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <location filename="../src/app/settings/window.cpp" line="4092"/>
+        <location filename="../src/app/settings/window.cpp" line="4912"/>
         <source>Music API configuration</source>
         <comment>music API configuration group</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4101"/>
+        <location filename="../src/app/settings/window.cpp" line="4921"/>
         <source>Get album cover images</source>
         <comment>music API configuration setting: gets album cover images from music APIs</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4112"/>
+        <location filename="../src/app/settings/window.cpp" line="4932"/>
         <source>Guess the album when it&apos;s missing</source>
         <comment>music API configuration setting: enabling this is useful when the media player does not report the album name, but you are okay with guessing it using one of the music APIs</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4135"/>
+        <location filename="../src/app/settings/window.cpp" line="4955"/>
         <source>Sending your country code is required to find certain songs that are only available in specific countries and can improve search results. Your country code is removed from any links before they are shown in your Discord status.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4161"/>
+        <location filename="../src/app/settings/window.cpp" line="4981"/>
         <source>Country code</source>
         <comment>music API configuration setting: override for the country code to send to an API to get localized search results</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4186"/>
+        <location filename="../src/app/settings/window.cpp" line="5006"/>
         <source>You can set the country code manually, if your device&apos;s and streaming service&apos;s country mismatch. Set this to the &lt;a {attributes}&gt;two-letter country code&lt;/a&gt; of your streaming service.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4263"/>
+        <location filename="../src/app/settings/window.cpp" line="5083"/>
         <source>Automatic</source>
         <comment>placeholder text for entering personal music API credentials</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4265"/>
+        <location filename="../src/app/settings/window.cpp" line="5085"/>
         <source>Required</source>
         <comment>placeholder text for a required field while entering personal music API credentials</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4031"/>
-        <location filename="../src/app/settings/window.cpp" line="4429"/>
+        <location filename="../src/app/settings/window.cpp" line="4660"/>
+        <location filename="../src/app/settings/window.cpp" line="5249"/>
         <source>Personal Spotify API credentials</source>
         <comment>music API configuration group</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="3988"/>
+        <location filename="../src/app/settings/window.cpp" line="4617"/>
         <source>Music APIs</source>
         <comment>services setting group</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4021"/>
+        <location filename="../src/app/settings/window.cpp" line="4650"/>
         <source>&lt;p&gt;To use the Spotify API, Spotify Premium is required. Create a Spotify application in the &lt;a {spotify_attributes}&gt;Spotify Developer Dashboard&lt;/a&gt;, then scroll down to {section_name} and enter the application credentials.&lt;/p&gt;&lt;p&gt;For more information, &lt;a {documentation_attributes}&gt;read the documentation&lt;/a&gt;.&lt;/p&gt;</source>
         <comment>music API configuration: Pop-up text for the banner that shows when trying to enable a music API that requires credentials, i.e. username and password or a client ID and client secret</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4038"/>
+        <location filename="../src/app/settings/window.cpp" line="4667"/>
         <source>Credentials required</source>
         <comment>music API configuration: Pop-up title for the banner that shows when trying to enable a music API that requires credentials, i.e. username and password or a client ID and client secret</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4206"/>
+        <location filename="../src/app/settings/window.cpp" line="4771"/>
+        <source>Third-party clients</source>
+        <comment>section in the &quot;Music APIs&quot; services settings group that is specifically for third-party clients of streaming services</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/app/settings/window.cpp" line="4795"/>
+        <source>Use the Spotify API, when listening to {player}</source>
+        <comment>services setting</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/app/settings/window.cpp" line="4814"/>
+        <source>Use the Apple Music API, when listening to {player}</source>
+        <comment>services setting</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/app/settings/window.cpp" line="4833"/>
+        <source>Use the TIDAL API, when listening to {player}</source>
+        <comment>services setting</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/app/settings/window.cpp" line="4852"/>
+        <source>Use the Deezer API, when listening to {player}</source>
+        <comment>services setting</comment>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/app/settings/window.cpp" line="4903"/>
+        <source>When using a music API with a third-party client, the streaming service logo is always shown to comply with music API terms.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/app/settings/window.cpp" line="5026"/>
         <source>{size}x{size}</source>
         <comment>music API configuration: text for an image size, e.g. 100x100 pixels or 800x800 pixels. The &quot;size&quot; is always a number</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4213"/>
+        <location filename="../src/app/settings/window.cpp" line="5033"/>
         <source>Automatic</source>
         <comment>music API configuration: option for the selection of cover image sizes. the optimal cover image size is determined automatically</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4220"/>
+        <location filename="../src/app/settings/window.cpp" line="5040"/>
         <source>Maximum</source>
         <comment>music API configuration: option for the selection of cover image sizes. this selects the maximum available cover image size</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4251"/>
+        <location filename="../src/app/settings/window.cpp" line="5071"/>
         <source>Album cover size</source>
         <comment>music API configuration setting: selection for the size of album cover images to use from music APIs</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4256"/>
+        <location filename="../src/app/settings/window.cpp" line="5076"/>
         <source>Selecting a cover image size only affects covers retrieved from music APIs. Local cover images from media players are currently limited to only a single size.</source>
         <comment>music API configuration setting: Information text for the selection of album cover image sizes from music APIs</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4453"/>
+        <location filename="../src/app/settings/window.cpp" line="5273"/>
         <source>Entering your own credentials can help with retrieving additional song metadata more reliably. Go to &lt;a {attributes}&gt;{spotify_developer_dashboard_link}&lt;/a&gt; and click on &quot;{create_app_text}&quot;, enter your information, then copy the &quot;{client_id_text}&quot; and &quot;{client_secret_text}&quot; and paste them above.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4470"/>
+        <location filename="../src/app/settings/window.cpp" line="5290"/>
         <source>Personal TIDAL API credentials</source>
         <comment>music API configuration group</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4479"/>
+        <location filename="../src/app/settings/window.cpp" line="5299"/>
         <source>Entering your own credentials can help with retrieving additional song metadata more reliably. Go to &lt;a {attributes}&gt;{tidal_developer_dashboard_link}&lt;/a&gt; and click on &quot;{create_app_text}&quot;, enter your information, then copy the &quot;{client_id_text}&quot; and &quot;{client_secret_text}&quot; and paste them above.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4496"/>
+        <location filename="../src/app/settings/window.cpp" line="5316"/>
         <source>Custom cover proxy server</source>
         <comment>Services configuration group</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4513"/>
+        <location filename="../src/app/settings/window.cpp" line="5333"/>
         <source>Websocket URL</source>
         <comment>Custom cover proxy server: Websocket server address/URL</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4544"/>
-        <location filename="../src/app/settings/window.cpp" line="4562"/>
+        <location filename="../src/app/settings/window.cpp" line="5364"/>
+        <location filename="../src/app/settings/window.cpp" line="5382"/>
         <source>Optional</source>
         <comment>Custom cover proxy server: Placeholder for optional configuration options</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4546"/>
+        <location filename="../src/app/settings/window.cpp" line="5366"/>
         <source>Username</source>
         <comment>Custom cover proxy server: The username that is needed for authentication</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4612"/>
+        <location filename="../src/app/settings/window.cpp" line="5432"/>
         <source>Password</source>
         <comment>Custom cover proxy server: The password that is needed for authentication</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4636"/>
+        <location filename="../src/app/settings/window.cpp" line="5456"/>
         <source>Save</source>
         <comment>Custom cover proxy server: Test and save the entered proxy server information</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4642"/>
+        <location filename="../src/app/settings/window.cpp" line="5462"/>
         <source>Need help? &lt;a {attributes}&gt;Read the documentation&lt;/a&gt;.</source>
         <comment>Custom cover proxy server: Help text on how to get started</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4662"/>
+        <location filename="../src/app/settings/window.cpp" line="5482"/>
         <source>Disable TLS verification</source>
         <comment>Custom cover proxy server: Whether to disable verification of the TLS certificate that the server provides. TLS is an acronym that stands for &quot;Transport Layer Security&quot;, it should not be translated</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4708"/>
+        <location filename="../src/app/settings/window.cpp" line="5528"/>
         <source>Testing connection details...</source>
         <comment>Custom cover proxy server: Currently in the process of testing the entered connection details before saving and using them</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4745"/>
+        <location filename="../src/app/settings/window.cpp" line="5565"/>
         <source>Connection failed. &lt;a {attributes}&gt;Need help?&lt;/a&gt;</source>
         <comment>Custom cover proxy server: The connection failed with a link to the documentation for help</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4753"/>
+        <location filename="../src/app/settings/window.cpp" line="5573"/>
         <source>Success! Connection details saved.</source>
         <comment>Custom cover proxy server: The connection details were tested successfully and are now saved</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4794"/>
+        <location filename="../src/app/settings/window.cpp" line="5614"/>
         <source>Maximum image size (in pixels)</source>
         <comment>Custom cover proxy server: The maximum size of uploaded cover images in pixels</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4840"/>
+        <location filename="../src/app/settings/window.cpp" line="5660"/>
         <source>Minimum required cache duration (in seconds)</source>
         <comment>Custom cover proxy server: The duration for which cover images are cached on the custom proxy server, in seconds</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="4881"/>
+        <location filename="../src/app/settings/window.cpp" line="5701"/>
         <source>You can host your own server to display higher quality cover images and to be independent of the built-in server. For more information read the &lt;a {attributes}&gt;documentation&lt;/a&gt;.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="7424"/>
-        <location filename="../src/app/settings/window.cpp" line="7450"/>
+        <location filename="../src/app/settings/window.cpp" line="8236"/>
+        <location filename="../src/app/settings/window.cpp" line="8262"/>
         <source>View</source>
         <comment>Metadata: Tab title for viewing an edit preset, e.g. a replacement or filter preset. Keep this text as short as possible</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="6958"/>
+        <location filename="../src/app/settings/window.cpp" line="7781"/>
         <source>A replacement with this name already exists.</source>
         <comment>Metadata: Error message when choosing a name for a replacement edit that is already being used</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="7475"/>
+        <location filename="../src/app/settings/window.cpp" line="8287"/>
         <source>Presets</source>
         <comment>Metadata: Tab name for preset edits. Presets are edits that come with Music Presence</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="7601"/>
+        <location filename="../src/app/settings/window.cpp" line="8413"/>
         <source>Replacements</source>
         <comment>Metadata: Tab name for custom replacement metadata edits. Replacements modify song metadata by replacing certain parts with e.g. regular expressions</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="7619"/>
+        <location filename="../src/app/settings/window.cpp" line="8431"/>
         <source>New replacement</source>
         <comment>Metadata: Tab name for creating a new custom replacement. Keep this text as short as possible</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="7630"/>
-        <location filename="../src/app/settings/window.cpp" line="7644"/>
-        <location filename="../src/app/settings/window.cpp" line="7694"/>
-        <location filename="../src/app/settings/window.cpp" line="7708"/>
+        <location filename="../src/app/settings/window.cpp" line="8442"/>
+        <location filename="../src/app/settings/window.cpp" line="8456"/>
+        <location filename="../src/app/settings/window.cpp" line="8506"/>
+        <location filename="../src/app/settings/window.cpp" line="8520"/>
         <source>Something went wrong</source>
         <comment>Metadata: Popup title for when an error occurred while saving an edit</comment>
         <translation type="unfinished">Valami hiba történt</translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="7677"/>
+        <location filename="../src/app/settings/window.cpp" line="8489"/>
         <source>Edit replacement</source>
         <comment>Metadata: Tab name for editing an existing custom replacement. Keep this text as short as possible</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../src/app/settings/window.cpp" line="8002"/>
+        <location filename="../src/app/settings/window.cpp" line="8814"/>
         <source>General</source>
         <comment>general tab for the discord appearance settings</comment>
         <translation type="unfinished">Általános</translation>
@@ -2241,37 +2393,37 @@ Támogathatod a fejlesztést adománnyal. Kattints ide vagy a tálca menüben a 
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../vendor/qt-components/src/components/general/HelpLinksPanel.cpp" line="80"/>
+        <location filename="../vendor/qt-components/src/components/general/HelpLinksPanel.cpp" line="90"/>
         <source>Visit the &lt;a {help_attributes}&gt;help page&lt;/a&gt; for solutions to common problems</source>
         <comment>Welcome: Help item</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../vendor/qt-components/src/components/general/HelpLinksPanel.cpp" line="89"/>
+        <location filename="../vendor/qt-components/src/components/general/HelpLinksPanel.cpp" line="99"/>
         <source>Join the Discord server: {discord_invite_link}</source>
         <comment>Welcome: Help item</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../vendor/qt-components/src/components/general/HelpLinksPanel.cpp" line="98"/>
+        <location filename="../vendor/qt-components/src/components/general/HelpLinksPanel.cpp" line="108"/>
         <source>Report a bug or suggest a new feature &lt;a {issue_tracker_attributes}&gt;here&lt;/a&gt;</source>
         <comment>Welcome: Help item</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../vendor/qt-components/src/components/general/HelpLinksPanel.cpp" line="108"/>
+        <location filename="../vendor/qt-components/src/components/general/HelpLinksPanel.cpp" line="118"/>
         <source>Check out the &lt;a {media_players_attributes}&gt;list of supported media players&lt;/a&gt;</source>
         <comment>Welcome: Help item</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../vendor/qt-components/src/components/general/HelpLinksPanel.cpp" line="118"/>
+        <location filename="../vendor/qt-components/src/components/general/HelpLinksPanel.cpp" line="128"/>
         <source>Find out how to &lt;a {add_support_attributes}&gt;add support for another media player&lt;/a&gt;</source>
         <comment>Welcome: Help item</comment>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../vendor/qt-components/src/components/general/HelpLinksPanel.cpp" line="128"/>
+        <location filename="../vendor/qt-components/src/components/general/HelpLinksPanel.cpp" line="80"/>
         <source>Read the documentation at {documentation_link}</source>
         <comment>Welcome: Help item</comment>
         <translation type="unfinished"></translation>
