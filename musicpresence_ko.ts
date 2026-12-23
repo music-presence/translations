@@ -507,7 +507,7 @@ You can support the development with a donation. Click here or in the tray menu 
         <location filename="../src/app/app.cpp" line="3542"/>
         <source>&lt;p&gt;&lt;b&gt;{app_name} is not allowed to automate &quot;{player_name}&quot;.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Open your system settings and enable automation for &quot;{player_name}&quot; under &quot;Privacy&amp;nbsp;&amp;amp;&amp;nbsp;Security&quot; &gt; &quot;Automation&quot; &gt; &quot;{app_name}&quot;.&lt;/p&gt;</source>
         <comment>explanation for macOS users where to enable app automation</comment>
-        <translation>&lt;p&gt;&lt;b&gt;{app_name}은(는) {player_name}을 자동화할 수 없습니다&lt;/b&gt;&lt;/p&gt;&lt;p&gt;시스템 설정을 열고 개인정보 보호&amp;nbsp;&amp;amp;&amp;nbsp;보안 &gt; 자동화 &gt; {app_name}에서 {player_name} 자동화를 허용해 주세요&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;b&gt;{app_name}은(는) &quot;{player_name}&quot;을(를) 자동화할 수 없습니다&lt;/b&gt;&lt;/p&gt;&lt;p&gt;시스템 설정을 열고 개인정보 보호&amp;nbsp;&amp;amp;&amp;nbsp;보안 &gt; 자동화 &gt; &quot;{app_name}&quot;에서 &quot;{player_name}&quot; 자동화를 허용해 주세요&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../src/app/app.cpp" line="3556"/>
@@ -596,7 +596,7 @@ You can support the development with a donation. Click here or in the tray menu 
         <location filename="../src/app/app.cpp" line="4383"/>
         <source>Clear current presence</source>
         <comment>checkbox text: clear the current presence once without disabling presence entirely. this appears when paused media is shown and there is no other way to clear the Discord presence</comment>
-        <translation type="unfinished"></translation>
+        <translation>현재 활동 상태 지우기</translation>
     </message>
     <message>
         <location filename="../src/app/app.cpp" line="5965"/>
@@ -1853,73 +1853,73 @@ You can support the development with a donation. Click here or in the tray menu 
         <location filename="../src/app/settings/window.cpp" line="1802"/>
         <source>{hours} hours</source>
         <comment>A number of hours, plural version. Keep as short as possible due to limited space</comment>
-        <translation type="unfinished"></translation>
+        <translation>{hours}시간</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="1811"/>
         <source>{hour} hour</source>
         <comment>A number of hours, singular version. Keep as short as possible due to limited space</comment>
-        <translation type="unfinished"></translation>
+        <translation>{hour}시간</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2353"/>
         <source>Album line</source>
         <comment>Display text type: Shows the line that contains the album after e.g. &quot;Listening to&quot;</comment>
-        <translation type="unfinished"></translation>
+        <translation>앨범 줄</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2361"/>
         <source>The &quot;{album_line}&quot; option is only available, when you configure your presence to show the album name on the first or second line. You can do this e.g. by showing only the album name or by showing the title and artist on a single line. This is due to a Discord limitation.</source>
         <comment>Explanation text for the &quot;Album line&quot; option of the &quot;Display text&quot; setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>&quot;{album_line}&quot; 옵션은 디스코드 상태 표시에서 앨범명이 첫 번째 또는 두 번째 줄에 표시되도록 설정한 경우에만 사용할 수 있습니다. 예를 들어 앨범명만 표시하거나, 제목과 아티스트를 한 줄에 함께 표시하도록 설정하면 됩니다. 이는 디스코드 자체의 제한으로 인한 것입니다.</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2886"/>
         <source>Show the title</source>
         <comment>appearance setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>제목 표시하기</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2903"/>
         <source>Show the artist name</source>
         <comment>appearance setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>아티스트 이름 표시하기</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2950"/>
         <source>Hide the album name when it matches the title</source>
         <comment>miscellaneous setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>앨범 이름이 제목과 일치할 경우 앨범 이름 숨기기</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2973"/>
         <source>Only show paused media after it played</source>
         <comment>appearance setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>재생한 적이 있는 미디어만 일시 정지 상태에서도 표시</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2977"/>
         <source>Never show ended media as paused</source>
         <comment>appearance setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>재생이 종료된 미디어는 일시 정지 상태로 표시하지 않음</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2999"/>
         <source>Limit how long paused media is shown</source>
         <comment>appearance setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>미디어 일시 정지 상태의 표시 시간 제한</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="3150"/>
         <source>Icons</source>
         <comment>discord appearance setting group for icons shown in the Discord presence</comment>
-        <translation type="unfinished"></translation>
+        <translation>아이콘</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="3169"/>
         <source>The logo of a media player is always shown for playing media, if the respective music API is enabled under {services_panel}, to comply with music API terms.</source>
         <comment>appearance setting: explanation for media player logos in the status. this only applies to playing media, not paused media</comment>
-        <translation type="unfinished"></translation>
+        <translation>음악 API의 이용 약관을 준수하기 위해, 해당 음악 API가 {services_panel}에서 활성화되어 있다면 재생 중인 미디어에는 해당 미디어 플레이어의 로고가 항상 표시됩니다.</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="3185"/>
@@ -1999,55 +1999,55 @@ You can support the development with a donation. Click here or in the tray menu 
         <location filename="../src/app/settings/window.cpp" line="3462"/>
         <source>Default</source>
         <comment>Status style: The default, unmodified style of the Discord status</comment>
-        <translation type="unfinished"></translation>
+        <translation>기본값</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="3464"/>
         <source>Lowercase</source>
         <comment>Status style: All text in the Discord status is displayed in lowercase</comment>
-        <translation type="unfinished"></translation>
+        <translation>소문자</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="3466"/>
         <source>Uppercase</source>
         <comment>Status style: All text in the Discord status is displayed in uppercase</comment>
-        <translation type="unfinished"></translation>
+        <translation>대문자</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="3471"/>
         <source>Choose a style for displayed text</source>
         <comment>setting for the style of the Discord status that influences how the text is displayed in the presence</comment>
-        <translation type="unfinished"></translation>
+        <translation>표시되는 텍스트 스타일 선택</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4455"/>
         <source>{apple_music} website</source>
         <comment>advanced setting group for the Apple Music website</comment>
-        <translation type="unfinished"></translation>
+        <translation>{apple_music} 웹사이트</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4460"/>
         <source>Fix incorrect playback information</source>
         <comment>advanced setting to fix incorrect playback information reported by the Apple Music website</comment>
-        <translation type="unfinished"></translation>
+        <translation>잘못된 재생 정보 수정</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4480"/>
         <source>Also try to fix playback information at startup (inaccurate)</source>
         <comment>advanced setting to try to fix incorrect playback information reported by the Apple Music website at startup of the app, which is not always possible or very reliable</comment>
-        <translation type="unfinished"></translation>
+        <translation>시작 시에도 잘못된 재생 정보 수정 시도</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4505"/>
         <source>Attempt to filter out {spotify} advertisements</source>
         <comment>advanced setting to filter out Spotify advertisements</comment>
-        <translation type="unfinished"></translation>
+        <translation>{spotify} 광고 필터링 시도</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4525"/>
         <source>Attempt to identify {spotify} podcasts</source>
         <comment>advanced setting to detect out Spotify podcasts</comment>
-        <translation type="unfinished"></translation>
+        <translation>{spotify} 팟캐스트 식별 시도</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4617"/>
@@ -2071,36 +2071,36 @@ You can support the development with a donation. Click here or in the tray menu 
         <location filename="../src/app/settings/window.cpp" line="4771"/>
         <source>Third-party clients</source>
         <comment>section in the &quot;Music APIs&quot; services settings group that is specifically for third-party clients of streaming services</comment>
-        <translation type="unfinished"></translation>
+        <translation>제삼자 클라이언트</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4795"/>
         <source>Use the Spotify API, when listening to {player}</source>
         <comment>services setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>{player} 재생 시 Spotify API 사용</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4814"/>
         <source>Use the Apple Music API, when listening to {player}</source>
         <comment>services setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>{player} 재생 시 Apple Music API 사용</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4833"/>
         <source>Use the TIDAL API, when listening to {player}</source>
         <comment>services setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>{player} 재생 시 TIDAL API 사용</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4852"/>
         <source>Use the Deezer API, when listening to {player}</source>
         <comment>services setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>{player} 재생 시 Deezer API 사용</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4903"/>
         <source>When using a music API with a third-party client, the streaming service logo is always shown to comply with music API terms.</source>
-        <translation type="unfinished"></translation>
+        <translation>타사 클라이언트에서 음악 API를 사용할 경우, 음악 API 이용 약관을 준수하기 위해 스트리밍 서비스 로고가 항상 표시됩니다.</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="5026"/>
