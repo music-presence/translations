@@ -486,7 +486,7 @@
         <location filename="../src/app/app.cpp" line="4383"/>
         <source>Clear current presence</source>
         <comment>checkbox text: clear the current presence once without disabling presence entirely. this appears when paused media is shown and there is no other way to clear the Discord presence</comment>
-        <translation type="unfinished"></translation>
+        <translation>Remover presença atual</translation>
     </message>
     <message>
         <location filename="../src/app/app.cpp" line="5965"/>
@@ -1178,7 +1178,7 @@ Podes ajudar no desenvolvimento com uma doação. Clica aqui ou na bandeja do si
         <location filename="../src/app/settings/window.cpp" line="3169"/>
         <source>The logo of a media player is always shown for playing media, if the respective music API is enabled under {services_panel}, to comply with music API terms.</source>
         <comment>appearance setting: explanation for media player logos in the status. this only applies to playing media, not paused media</comment>
-        <translation type="unfinished"></translation>
+        <translation>O logo de um reprodutor de média é sempre apresentado para média em reprodução, se o respetivo API da música estiver ativo sobre {services_panel}, para cumprir com os termos do API da música.</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="3734"/>
@@ -1421,25 +1421,25 @@ Podes ajudar no desenvolvimento com uma doação. Clica aqui ou na bandeja do si
         <location filename="../src/app/settings/window.cpp" line="1802"/>
         <source>{hours} hours</source>
         <comment>A number of hours, plural version. Keep as short as possible due to limited space</comment>
-        <translation type="unfinished"></translation>
+        <translation>{hours} horas</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="1811"/>
         <source>{hour} hour</source>
         <comment>A number of hours, singular version. Keep as short as possible due to limited space</comment>
-        <translation type="unfinished"></translation>
+        <translation>{hour} hora</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2353"/>
         <source>Album line</source>
         <comment>Display text type: Shows the line that contains the album after e.g. &quot;Listening to&quot;</comment>
-        <translation type="unfinished"></translation>
+        <translation>Linha do álbum</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2361"/>
         <source>The &quot;{album_line}&quot; option is only available, when you configure your presence to show the album name on the first or second line. You can do this e.g. by showing only the album name or by showing the title and artist on a single line. This is due to a Discord limitation.</source>
         <comment>Explanation text for the &quot;Album line&quot; option of the &quot;Display text&quot; setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>A opção &quot;{album_line}&quot; apenas está disponível quando a presença é configurada para apresentar o nome do álbum na primeira ou segunda linha. Podes fazê-lo, por ex. ao mostrar apenas o nome do álbum ou ao mostrar o título e artista numa só linha. Isto é devido a uma limitação do Discord.</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2484"/>
@@ -1528,13 +1528,13 @@ Podes ajudar no desenvolvimento com uma doação. Clica aqui ou na bandeja do si
         <location filename="../src/app/settings/window.cpp" line="2886"/>
         <source>Show the title</source>
         <comment>appearance setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar o título</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2903"/>
         <source>Show the artist name</source>
         <comment>appearance setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Mostrar o nome do artista</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2933"/>
@@ -1546,7 +1546,7 @@ Podes ajudar no desenvolvimento com uma doação. Clica aqui ou na bandeja do si
         <location filename="../src/app/settings/window.cpp" line="2950"/>
         <source>Hide the album name when it matches the title</source>
         <comment>miscellaneous setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Ocultar o nome do álbum quando corresponde ao título</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2955"/>
@@ -1570,25 +1570,25 @@ Podes ajudar no desenvolvimento com uma doação. Clica aqui ou na bandeja do si
         <location filename="../src/app/settings/window.cpp" line="2973"/>
         <source>Only show paused media after it played</source>
         <comment>appearance setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Apenas apresentar média em pausa após a reprodução</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2977"/>
         <source>Never show ended media as paused</source>
         <comment>appearance setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Nunca apresentar média terminada como em pausa</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2999"/>
         <source>Limit how long paused media is shown</source>
         <comment>appearance setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Limitar quanto tempo é apresentado da média em pausa</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="3150"/>
         <source>Icons</source>
         <comment>discord appearance setting group for icons shown in the Discord presence</comment>
-        <translation type="unfinished"></translation>
+        <translation>Ícones</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="3158"/>
@@ -1999,55 +1999,55 @@ Podes ajudar no desenvolvimento com uma doação. Clica aqui ou na bandeja do si
         <location filename="../src/app/settings/window.cpp" line="3462"/>
         <source>Default</source>
         <comment>Status style: The default, unmodified style of the Discord status</comment>
-        <translation type="unfinished"></translation>
+        <translation>Padrão</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="3464"/>
         <source>Lowercase</source>
         <comment>Status style: All text in the Discord status is displayed in lowercase</comment>
-        <translation type="unfinished"></translation>
+        <translation>Mínusculas</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="3466"/>
         <source>Uppercase</source>
         <comment>Status style: All text in the Discord status is displayed in uppercase</comment>
-        <translation type="unfinished"></translation>
+        <translation>Maiúsculas</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="3471"/>
         <source>Choose a style for displayed text</source>
         <comment>setting for the style of the Discord status that influences how the text is displayed in the presence</comment>
-        <translation type="unfinished"></translation>
+        <translation>Escolhe um estilo para o texto apresentado</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4455"/>
         <source>{apple_music} website</source>
         <comment>advanced setting group for the Apple Music website</comment>
-        <translation type="unfinished"></translation>
+        <translation>Página web da {apple_music}</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4460"/>
         <source>Fix incorrect playback information</source>
         <comment>advanced setting to fix incorrect playback information reported by the Apple Music website</comment>
-        <translation type="unfinished"></translation>
+        <translation>Corrigir informação de reprodução incorreta</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4480"/>
         <source>Also try to fix playback information at startup (inaccurate)</source>
         <comment>advanced setting to try to fix incorrect playback information reported by the Apple Music website at startup of the app, which is not always possible or very reliable</comment>
-        <translation type="unfinished"></translation>
+        <translation>Tentar corrigir também informação de reprodução ao iniciar (impreciso)</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4505"/>
         <source>Attempt to filter out {spotify} advertisements</source>
         <comment>advanced setting to filter out Spotify advertisements</comment>
-        <translation type="unfinished"></translation>
+        <translation>Tentar filtrar publicidade do {spotify}</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4525"/>
         <source>Attempt to identify {spotify} podcasts</source>
         <comment>advanced setting to detect out Spotify podcasts</comment>
-        <translation type="unfinished"></translation>
+        <translation>Tentar identificar podcasts do {spotify}</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4617"/>
@@ -2071,36 +2071,36 @@ Podes ajudar no desenvolvimento com uma doação. Clica aqui ou na bandeja do si
         <location filename="../src/app/settings/window.cpp" line="4771"/>
         <source>Third-party clients</source>
         <comment>section in the &quot;Music APIs&quot; services settings group that is specifically for third-party clients of streaming services</comment>
-        <translation type="unfinished"></translation>
+        <translation>Clientes de terceiros</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4795"/>
         <source>Use the Spotify API, when listening to {player}</source>
         <comment>services setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Usar o API do Spotify ao ouvir do/a {player}</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4814"/>
         <source>Use the Apple Music API, when listening to {player}</source>
         <comment>services setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Usar o API da Apple Music ao ouvir do/a {player}</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4833"/>
         <source>Use the TIDAL API, when listening to {player}</source>
         <comment>services setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Usar o API do TIDAL ao ouvir do/a {player}</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4852"/>
         <source>Use the Deezer API, when listening to {player}</source>
         <comment>services setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Usar o API do Deezer ao ouvir do/a {player}</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4903"/>
         <source>When using a music API with a third-party client, the streaming service logo is always shown to comply with music API terms.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ao usar um API de música com um cliente de terceiros, o logo do serviço que transmite é sempre apresentado para cumprir com os termos do API de música.</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="5026"/>
