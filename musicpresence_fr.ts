@@ -1998,7 +1998,7 @@ Vous pouvez soutenir son développement avec un don. Cliquez ici ou dans le menu
         <location filename="../src/app/settings/window.cpp" line="4455"/>
         <source>{apple_music} website</source>
         <comment>advanced setting group for the Apple Music website</comment>
-        <translation>{apple_music} site web</translation>
+        <translation>Site web {apple_music}</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4460"/>
