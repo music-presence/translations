@@ -491,7 +491,7 @@
         <location filename="../src/app/app.cpp" line="4383"/>
         <source>Clear current presence</source>
         <comment>checkbox text: clear the current presence once without disabling presence entirely. this appears when paused media is shown and there is no other way to clear the Discord presence</comment>
-        <translation type="unfinished"></translation>
+        <translation>Xoá trạng thái hiện tại</translation>
     </message>
     <message>
         <location filename="../src/app/app.cpp" line="5965"/>
@@ -1122,13 +1122,13 @@ Bạn có thể trợ giúp quá trình phát triển bằng một sự quyên g
         <location filename="../src/app/settings/window.cpp" line="1802"/>
         <source>{hours} hours</source>
         <comment>A number of hours, plural version. Keep as short as possible due to limited space</comment>
-        <translation type="unfinished"></translation>
+        <translation>{hours} giờ</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="1811"/>
         <source>{hour} hour</source>
         <comment>A number of hours, singular version. Keep as short as possible due to limited space</comment>
-        <translation type="unfinished"></translation>
+        <translation>{hour} giờ</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="1837"/>
@@ -1190,7 +1190,7 @@ Bạn có thể trợ giúp quá trình phát triển bằng một sự quyên g
         <location filename="../src/app/settings/window.cpp" line="3169"/>
         <source>The logo of a media player is always shown for playing media, if the respective music API is enabled under {services_panel}, to comply with music API terms.</source>
         <comment>appearance setting: explanation for media player logos in the status. this only applies to playing media, not paused media</comment>
-        <translation type="unfinished"></translation>
+        <translation>Logo của trình phát luôn được hiển thị khi đang phát nếu API nhạc tương ứng được bật ở {services_panel}, để tuân thủ các điều khoản của API nhạc.</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="3734"/>
@@ -1450,13 +1450,13 @@ Bạn có thể trợ giúp quá trình phát triển bằng một sự quyên g
         <location filename="../src/app/settings/window.cpp" line="2353"/>
         <source>Album line</source>
         <comment>Display text type: Shows the line that contains the album after e.g. &quot;Listening to&quot;</comment>
-        <translation type="unfinished"></translation>
+        <translation>Tên Album</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2361"/>
         <source>The &quot;{album_line}&quot; option is only available, when you configure your presence to show the album name on the first or second line. You can do this e.g. by showing only the album name or by showing the title and artist on a single line. This is due to a Discord limitation.</source>
         <comment>Explanation text for the &quot;Album line&quot; option of the &quot;Display text&quot; setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Tuỳ chọn &quot;{album_line}&quot; chỉ khả dụng khi bạn cấu hình trạng thái hiển thị tên album ở dòng đầu hoặc dòng hai. Bạn có thể làm điều này, ví dụ, bằng cách chỉ hiện thị tên album hoặc chỉ hiển thị tên bài hát và nghệ sĩ ở cùng một dòng. Việc này bị hạn chế bởi Discord.</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2484"/>
@@ -1545,13 +1545,13 @@ Bạn có thể trợ giúp quá trình phát triển bằng một sự quyên g
         <location filename="../src/app/settings/window.cpp" line="2886"/>
         <source>Show the title</source>
         <comment>appearance setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Hiển thị tên bài hát</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2903"/>
         <source>Show the artist name</source>
         <comment>appearance setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Hiển thị tên nghệ sĩ</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2933"/>
@@ -1563,7 +1563,7 @@ Bạn có thể trợ giúp quá trình phát triển bằng một sự quyên g
         <location filename="../src/app/settings/window.cpp" line="2950"/>
         <source>Hide the album name when it matches the title</source>
         <comment>miscellaneous setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Ẩn tên album khi nó trùng với tên bài hát</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2955"/>
@@ -1587,25 +1587,25 @@ Bạn có thể trợ giúp quá trình phát triển bằng một sự quyên g
         <location filename="../src/app/settings/window.cpp" line="2973"/>
         <source>Only show paused media after it played</source>
         <comment>appearance setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Chỉ hiển thị nội dung đang tạm dừng sau khi đã phát</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2977"/>
         <source>Never show ended media as paused</source>
         <comment>appearance setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Không hiển thị nội dung đã kết thúc dưới dạng đang tạm dừng</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2999"/>
         <source>Limit how long paused media is shown</source>
         <comment>appearance setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Giới hạn thời gian hiển thị nội dung đang tạm dừng</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="3150"/>
         <source>Icons</source>
         <comment>discord appearance setting group for icons shown in the Discord presence</comment>
-        <translation type="unfinished"></translation>
+        <translation>Biểu tượng</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="3158"/>
@@ -2004,55 +2004,55 @@ Bạn có thể trợ giúp quá trình phát triển bằng một sự quyên g
         <location filename="../src/app/settings/window.cpp" line="3462"/>
         <source>Default</source>
         <comment>Status style: The default, unmodified style of the Discord status</comment>
-        <translation type="unfinished"></translation>
+        <translation>Mặc định</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="3464"/>
         <source>Lowercase</source>
         <comment>Status style: All text in the Discord status is displayed in lowercase</comment>
-        <translation type="unfinished"></translation>
+        <translation>Chữ thường</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="3466"/>
         <source>Uppercase</source>
         <comment>Status style: All text in the Discord status is displayed in uppercase</comment>
-        <translation type="unfinished"></translation>
+        <translation>Chữ hoa</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="3471"/>
         <source>Choose a style for displayed text</source>
         <comment>setting for the style of the Discord status that influences how the text is displayed in the presence</comment>
-        <translation type="unfinished"></translation>
+        <translation>Chọn kiểu hiển thị văn bản</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4455"/>
         <source>{apple_music} website</source>
         <comment>advanced setting group for the Apple Music website</comment>
-        <translation type="unfinished"></translation>
+        <translation>Trang web {apple_music}</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4460"/>
         <source>Fix incorrect playback information</source>
         <comment>advanced setting to fix incorrect playback information reported by the Apple Music website</comment>
-        <translation type="unfinished"></translation>
+        <translation>Sửa thông tin phát không chính xác</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4480"/>
         <source>Also try to fix playback information at startup (inaccurate)</source>
         <comment>advanced setting to try to fix incorrect playback information reported by the Apple Music website at startup of the app, which is not always possible or very reliable</comment>
-        <translation type="unfinished"></translation>
+        <translation>Đồng thời cố gắng sửa thông tin phát khi khởi động (không chính xác)</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4505"/>
         <source>Attempt to filter out {spotify} advertisements</source>
         <comment>advanced setting to filter out Spotify advertisements</comment>
-        <translation type="unfinished"></translation>
+        <translation>Cố gắng lọc quảng cáo {spotify}</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4525"/>
         <source>Attempt to identify {spotify} podcasts</source>
         <comment>advanced setting to detect out Spotify podcasts</comment>
-        <translation type="unfinished"></translation>
+        <translation>Cố gắng nhận dạng {spotify} podcasts</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4617"/>
@@ -2076,36 +2076,36 @@ Bạn có thể trợ giúp quá trình phát triển bằng một sự quyên g
         <location filename="../src/app/settings/window.cpp" line="4771"/>
         <source>Third-party clients</source>
         <comment>section in the &quot;Music APIs&quot; services settings group that is specifically for third-party clients of streaming services</comment>
-        <translation type="unfinished"></translation>
+        <translation>Ứng dụng bên thứ ba</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4795"/>
         <source>Use the Spotify API, when listening to {player}</source>
         <comment>services setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Sử dụng API Spotify khi nghe nhạc trên {player}</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4814"/>
         <source>Use the Apple Music API, when listening to {player}</source>
         <comment>services setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Sử dụng API Apple Music khi nghe nhạc trên {player}</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4833"/>
         <source>Use the TIDAL API, when listening to {player}</source>
         <comment>services setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Sử dụng API Tidal khi nghe nhạc trên {player}</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4852"/>
         <source>Use the Deezer API, when listening to {player}</source>
         <comment>services setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Sử dụng API Deezer khi nghe nhạc trên {player}</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4903"/>
         <source>When using a music API with a third-party client, the streaming service logo is always shown to comply with music API terms.</source>
-        <translation type="unfinished"></translation>
+        <translation>Khi sử dụng API nhạc cùng với một ứng dụng bên thứ ba, logo của dịch vụ phát sẽ luôn hiển thị để tuân thủ các điều khoản của API nhạc.</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="5026"/>
