@@ -587,7 +587,7 @@ Puoi supportarne lo sviluppo con una donazione. Clicca qui o nel menu dell’are
         <location filename="../src/app/app.cpp" line="4383"/>
         <source>Clear current presence</source>
         <comment>checkbox text: clear the current presence once without disabling presence entirely. this appears when paused media is shown and there is no other way to clear the Discord presence</comment>
-        <translation type="unfinished"></translation>
+        <translation>Rimuovi l’attività corrente da Discord</translation>
     </message>
     <message>
         <location filename="../src/app/app.cpp" line="5965"/>
@@ -682,7 +682,7 @@ Puoi supportarne lo sviluppo con una donazione. Clicca qui o nel menu dell’are
         <location filename="../src/app/app.cpp" line="6974"/>
         <source>Error: Installation failed</source>
         <comment>update error hint</comment>
-        <translation>Errore: installazione fallita</translation>
+        <translation>Errore: installazione non riuscita</translation>
     </message>
     <message>
         <location filename="../src/app/app.cpp" line="6999"/>
@@ -695,7 +695,7 @@ Puoi supportarne lo sviluppo con una donazione. Clicca qui o nel menu dell’are
         <location filename="../src/app/app.cpp" line="7012"/>
         <source>Update installation failed</source>
         <comment>update error hint</comment>
-        <translation>Installazione dell’aggiornamento fallita</translation>
+        <translation>Installazione dell’aggiornamento non riuscita</translation>
     </message>
     <message>
         <location filename="../src/app/app.cpp" line="7017"/>
@@ -1173,7 +1173,7 @@ Puoi supportarne lo sviluppo con una donazione. Clicca qui o nel menu dell’are
         <location filename="../src/app/settings/window.cpp" line="3169"/>
         <source>The logo of a media player is always shown for playing media, if the respective music API is enabled under {services_panel}, to comply with music API terms.</source>
         <comment>appearance setting: explanation for media player logos in the status. this only applies to playing media, not paused media</comment>
-        <translation type="unfinished"></translation>
+        <translation>Se la relativa API musicale è abilitata in {services_panel}, il logo del lettore multimediale viene sempre mostrato durante la riproduzione, come previsto dalle condizioni d’uso dell’API.</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="3734"/>
@@ -1421,25 +1421,25 @@ Puoi supportarne lo sviluppo con una donazione. Clicca qui o nel menu dell’are
         <location filename="../src/app/settings/window.cpp" line="1802"/>
         <source>{hours} hours</source>
         <comment>A number of hours, plural version. Keep as short as possible due to limited space</comment>
-        <translation type="unfinished"></translation>
+        <translation>{hours} ore</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="1811"/>
         <source>{hour} hour</source>
         <comment>A number of hours, singular version. Keep as short as possible due to limited space</comment>
-        <translation type="unfinished"></translation>
+        <translation>{hours} ora</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2353"/>
         <source>Album line</source>
         <comment>Display text type: Shows the line that contains the album after e.g. &quot;Listening to&quot;</comment>
-        <translation type="unfinished"></translation>
+        <translation>Riga dell’album</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2361"/>
         <source>The &quot;{album_line}&quot; option is only available, when you configure your presence to show the album name on the first or second line. You can do this e.g. by showing only the album name or by showing the title and artist on a single line. This is due to a Discord limitation.</source>
         <comment>Explanation text for the &quot;Album line&quot; option of the &quot;Display text&quot; setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>L’opzione &quot;{album_line}&quot; è disponibile solo se configuri la tua attività di Discord in modo che il titolo dell’album venga mostrato nella prima o nella seconda riga. Puoi farlo, ad esempio, mostrando solo il titolo dell’album oppure il titolo del brano e il nome dell’artista su un’unica riga. Ciò è dovuto a una limitazione di Discord.</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2484"/>
@@ -1479,7 +1479,7 @@ Puoi supportarne lo sviluppo con una donazione. Clicca qui o nel menu dell’are
         <location filename="../src/app/settings/window.cpp" line="3770"/>
         <source>Invalid</source>
         <comment>The entered text is invalid or contains errors</comment>
-        <translation>Invalido</translation>
+        <translation>Non valido</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2742"/>
@@ -1528,13 +1528,13 @@ Puoi supportarne lo sviluppo con una donazione. Clicca qui o nel menu dell’are
         <location filename="../src/app/settings/window.cpp" line="2886"/>
         <source>Show the title</source>
         <comment>appearance setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Mostra il titolo del brano</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2903"/>
         <source>Show the artist name</source>
         <comment>appearance setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Mostra il nome dell’artista</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2933"/>
@@ -1546,7 +1546,7 @@ Puoi supportarne lo sviluppo con una donazione. Clicca qui o nel menu dell’are
         <location filename="../src/app/settings/window.cpp" line="2950"/>
         <source>Hide the album name when it matches the title</source>
         <comment>miscellaneous setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Nascondi il titolo dell’album quando coincide con quello del brano</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2955"/>
@@ -1570,25 +1570,25 @@ Puoi supportarne lo sviluppo con una donazione. Clicca qui o nel menu dell’are
         <location filename="../src/app/settings/window.cpp" line="2973"/>
         <source>Only show paused media after it played</source>
         <comment>appearance setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Mostra i brani in pausa solo se la riproduzione è già iniziata</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2977"/>
         <source>Never show ended media as paused</source>
         <comment>appearance setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Non mostrare mai i brani terminati come se fossero in pausa</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2999"/>
         <source>Limit how long paused media is shown</source>
         <comment>appearance setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Limita il tempo di visualizzazione dei brani in pausa</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="3150"/>
         <source>Icons</source>
         <comment>discord appearance setting group for icons shown in the Discord presence</comment>
-        <translation type="unfinished"></translation>
+        <translation>Icone</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="3158"/>
@@ -1746,7 +1746,7 @@ Puoi supportarne lo sviluppo con una donazione. Clicca qui o nel menu dell’are
         <location filename="../src/app/settings/window.cpp" line="4132"/>
         <source>Reset to default</source>
         <comment>reset an overridden setting</comment>
-        <translation>Ripristina alle impostazioni predefinite</translation>
+        <translation>Ripristina il valore predefinito</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4379"/>
@@ -1964,7 +1964,7 @@ Puoi supportarne lo sviluppo con una donazione. Clicca qui o nel menu dell’are
         <location filename="../src/app/settings/window.cpp" line="3304"/>
         <source>Invalid URL</source>
         <comment>The entered URL is invalid or contains errors</comment>
-        <translation>URL invalido</translation>
+        <translation>URL non valido</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="3376"/>
@@ -1994,55 +1994,55 @@ Puoi supportarne lo sviluppo con una donazione. Clicca qui o nel menu dell’are
         <location filename="../src/app/settings/window.cpp" line="3462"/>
         <source>Default</source>
         <comment>Status style: The default, unmodified style of the Discord status</comment>
-        <translation type="unfinished"></translation>
+        <translation>Predefinito</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="3464"/>
         <source>Lowercase</source>
         <comment>Status style: All text in the Discord status is displayed in lowercase</comment>
-        <translation type="unfinished"></translation>
+        <translation>Minuscolo</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="3466"/>
         <source>Uppercase</source>
         <comment>Status style: All text in the Discord status is displayed in uppercase</comment>
-        <translation type="unfinished"></translation>
+        <translation>Maiuscolo</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="3471"/>
         <source>Choose a style for displayed text</source>
         <comment>setting for the style of the Discord status that influences how the text is displayed in the presence</comment>
-        <translation type="unfinished"></translation>
+        <translation>Scegli lo stile del testo mostrato</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4455"/>
         <source>{apple_music} website</source>
         <comment>advanced setting group for the Apple Music website</comment>
-        <translation type="unfinished"></translation>
+        <translation>Sito web di {apple_music}</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4460"/>
         <source>Fix incorrect playback information</source>
         <comment>advanced setting to fix incorrect playback information reported by the Apple Music website</comment>
-        <translation type="unfinished"></translation>
+        <translation>Correggi le informazioni errate sulla riproduzione</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4480"/>
         <source>Also try to fix playback information at startup (inaccurate)</source>
         <comment>advanced setting to try to fix incorrect playback information reported by the Apple Music website at startup of the app, which is not always possible or very reliable</comment>
-        <translation type="unfinished"></translation>
+        <translation>Prova a correggere le informazioni sulla riproduzione anche all’avvio dell’applicazione (risultati non sempre precisi)</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4505"/>
         <source>Attempt to filter out {spotify} advertisements</source>
         <comment>advanced setting to filter out Spotify advertisements</comment>
-        <translation type="unfinished"></translation>
+        <translation>Prova a filtrare le pubblicità di {spotify}</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4525"/>
         <source>Attempt to identify {spotify} podcasts</source>
         <comment>advanced setting to detect out Spotify podcasts</comment>
-        <translation type="unfinished"></translation>
+        <translation>Prova a riconoscere i podcast di {spotify}</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4617"/>
@@ -2066,36 +2066,36 @@ Puoi supportarne lo sviluppo con una donazione. Clicca qui o nel menu dell’are
         <location filename="../src/app/settings/window.cpp" line="4771"/>
         <source>Third-party clients</source>
         <comment>section in the &quot;Music APIs&quot; services settings group that is specifically for third-party clients of streaming services</comment>
-        <translation type="unfinished"></translation>
+        <translation>Client di terze parti</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4795"/>
         <source>Use the Spotify API, when listening to {player}</source>
         <comment>services setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Usa l’API di Spotify quando ascolti su {player}</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4814"/>
         <source>Use the Apple Music API, when listening to {player}</source>
         <comment>services setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Usa l’API di Apple Music quando ascolti su {player}</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4833"/>
         <source>Use the TIDAL API, when listening to {player}</source>
         <comment>services setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Usa l’API di TIDAL quando ascolti su {player}</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4852"/>
         <source>Use the Deezer API, when listening to {player}</source>
         <comment>services setting</comment>
-        <translation type="unfinished"></translation>
+        <translation>Usa l’API di Deezer quando ascolti su {player}</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4903"/>
         <source>When using a music API with a third-party client, the streaming service logo is always shown to comply with music API terms.</source>
-        <translation type="unfinished"></translation>
+        <translation>Quando usi un’API musicale con un client di terze parti, il logo del servizio di streaming viene sempre mostrato, come previsto dalle condizioni d’uso dell’API.</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="5026"/>
@@ -2202,7 +2202,7 @@ Puoi supportarne lo sviluppo con una donazione. Clicca qui o nel menu dell’are
         <location filename="../src/app/settings/window.cpp" line="5565"/>
         <source>Connection failed. &lt;a {attributes}&gt;Need help?&lt;/a&gt;</source>
         <comment>Custom cover proxy server: The connection failed with a link to the documentation for help</comment>
-        <translation>Connessione fallita. &lt;a {attributes}&gt;Hai bisogno di aiuto?&lt;/a&gt;</translation>
+        <translation>Connessione non riuscita. &lt;a {attributes}&gt;Hai bisogno di aiuto?&lt;/a&gt;</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="5573"/>
@@ -2420,7 +2420,7 @@ Puoi supportarne lo sviluppo con una donazione. Clicca qui o nel menu dell’are
         <location filename="../vendor/qt-components/src/components/general/DonatePanel.cpp" line="186"/>
         <source>{ko_fi}: Accepts PayPal and local payment methods</source>
         <comment>donation settings panel: Ko-fi donation option. keep this text as short as possible. Ko-fi accepts PayPal and many local payment methods</comment>
-        <translation>{ko_fi}: Accetta Paypal e metodi di pagamento locali</translation>
+        <translation>{ko_fi}: Accetta PayPal e metodi di pagamento locali</translation>
     </message>
     <message>
         <location filename="../vendor/qt-components/src/components/general/DonatePanel.cpp" line="201"/>
@@ -3356,7 +3356,7 @@ Puoi supportarne lo sviluppo con una donazione. Clicca qui o nel menu dell’are
         <location filename="../vendor/qt-components/src/components/scrobbling/ScrobblingAccountsPanel.cpp" line="437"/>
         <source>The account credentials are stored in your keychain.</source>
         <comment>Scrobbling: Hover text to indicate that account credentials are stored securely in the system&apos;s keychain</comment>
-        <translation>Le informazioni dell&apos;account sono salvate nel portachiavi di sistema.</translation>
+        <translation>Le credenziali dell&apos;account sono salvate nel portachiavi di sistema.</translation>
     </message>
     <message>
         <location filename="../vendor/qt-components/src/components/scrobbling/ScrobblingAccountsPanel.cpp" line="441"/>
@@ -3514,7 +3514,7 @@ Puoi supportarne lo sviluppo con una donazione. Clicca qui o nel menu dell’are
         <location filename="../vendor/qt-components/src/components/scrobbling/ScrobblingConfigurationPanel.cpp" line="127"/>
         <source>Minimum required playback time</source>
         <comment>Scrobbling: The amount of playback time that is neede for a track to be scrobbled</comment>
-        <translation>Durata minima richiesta di riproduzione del brano</translation>
+        <translation>Tempo minimo richiesto di riproduzione del brano</translation>
     </message>
     <message>
         <location filename="../vendor/qt-components/src/components/scrobbling/ScrobblingConfigurationPanel.cpp" line="136"/>
@@ -3556,7 +3556,7 @@ Puoi supportarne lo sviluppo con una donazione. Clicca qui o nel menu dell’are
         <location filename="../vendor/qt-components/src/components/scrobbling/ScrobblingConfigurationPanel.cpp" line="285"/>
         <source>As soon as the required playback time is reached</source>
         <comment>Scrobbling: Option to decide when to scrobble</comment>
-        <translation>Non appena la durata di riproduzione richiesta viene raggiunta</translation>
+        <translation>Non appena il tempo di riproduzione richiesto viene raggiunto</translation>
     </message>
     <message>
         <location filename="../vendor/qt-components/src/components/scrobbling/ScrobblingConfigurationPanel.cpp" line="289"/>
@@ -3604,13 +3604,13 @@ Puoi supportarne lo sviluppo con una donazione. Clicca qui o nel menu dell’are
         <location filename="../vendor/qt-components/src/components/scrobbling/ScrobblingConfigurationPanel.cpp" line="429"/>
         <source>Whether to allow a track with an unknown duration to be scrobbled again when being rewinded to the beginning or when being played on repeat. Note that rewinding early in the track can lead to a scrobble then.</source>
         <comment>Scrobbling: Description for the &quot;Allow multiple scrobbles&quot; setting for when the track duration is unknown</comment>
-        <translation>Il permesso di esecuzione dello scrobbling di una traccia con durata sconosciuta quando si riavvolge all&apos;inizio o quando si riproduce in ripetizione. Nota bene che un riavvolgimento all&apos;inizio della traccia, anche se eseguito molto presto, può generare uno scrobbling.</translation>
+        <translation>Il permesso di esecuzione dello scrobbling di un brano con durata sconosciuta quando si riavvolge all&apos;inizio o quando si riproduce in ripetizione. Nota bene che un riavvolgimento all&apos;inizio del brano, anche se eseguito molto presto, può generare uno scrobbling.</translation>
     </message>
     <message>
         <location filename="../vendor/qt-components/src/components/scrobbling/ScrobblingConfigurationPanel.cpp" line="441"/>
         <source>Minimum playback time</source>
         <comment>Scrobbling: Minimum time for which a track without a duration has to be played to be scrobbled</comment>
-        <translation>Durata minima di riproduzione</translation>
+        <translation>Tempo minimo di riproduzione</translation>
     </message>
     <message>
         <location filename="../vendor/qt-components/src/components/scrobbling/ScrobblingConfigurationPanel.cpp" line="482"/>
@@ -3664,7 +3664,7 @@ Puoi supportarne lo sviluppo con una donazione. Clicca qui o nel menu dell’are
         <location filename="../vendor/qt-components/src/components/scrobbling/ScrobblingConfigurationPanel.cpp" line="625"/>
         <source>When a track is rewinded, it needs to be rewinded by at least this much in order to be scrobbled. Note that a track always needs to be rewinded by at least the minimum required playback time.</source>
         <comment>Scrobbling: Description for the &quot;Minimum rewind duration&quot; setting</comment>
-        <translation>Quando un brano viene riavvolto, dev&apos;essere riavvolto di almeno questo quantitativo per far sì che venga effettuato lo scrobbling. Nota bene che un brano deve sempre essere riavvolto almeno della minima durata della riproduzione.</translation>
+        <translation>Quando un brano viene riavvolto, dev&apos;essere riavvolto di almeno questo quantitativo per far sì che venga effettuato lo scrobbling. Nota bene che un brano deve sempre essere riavvolto almeno del tempo minimo di riproduzione.</translation>
     </message>
     <message>
         <location filename="../vendor/qt-components/src/components/scrobbling/ScrobblingConfigurationPanel.cpp" line="639"/>
@@ -3864,7 +3864,7 @@ Puoi supportarne lo sviluppo con una donazione. Clicca qui o nel menu dell’are
         <location filename="../vendor/qt-components/src/components/scrobbling/ScrobblingLicenseInfoCard.cpp" line="235"/>
         <source>ID</source>
         <comment>Scrobbling: Label for the ID of a scrobbling license. Keep this text short</comment>
-        <translation>Identificativo</translation>
+        <translation>ID</translation>
     </message>
     <message>
         <location filename="../vendor/qt-components/src/components/scrobbling/ScrobblingLicenseInfoCard.cpp" line="242"/>
@@ -3945,7 +3945,7 @@ Puoi supportarne lo sviluppo con una donazione. Clicca qui o nel menu dell’are
         <location filename="../vendor/qt-components/src/components/scrobbling/ScrobblingLicensePanel.cpp" line="256"/>
         <source>You can import your license by dragging the license file into this window or by opening the file selector via the button below. Before buying a license you have the option to try all features by starting a free trial.</source>
         <comment>Scrobbling: Description text of the scrobbling license panel</comment>
-        <translation>Puoi importare la tua licenza trascinandone il file dentro questa finestra o selezionandolo tramite il tasto sottostante. Prima di acquistare una licenza hai la possibilità di provare tutte le funzioni iniziando un periodo di prova gratuito.</translation>
+        <translation>Puoi importare la tua licenza trascinandone il file dentro questa finestra o selezionandolo tramite il pulsante sottostante. Prima di acquistare una licenza hai la possibilità di provare tutte le funzioni iniziando un periodo di prova gratuito.</translation>
     </message>
     <message>
         <location filename="../vendor/qt-components/src/components/scrobbling/ScrobblingLicensePanel.cpp" line="298"/>
