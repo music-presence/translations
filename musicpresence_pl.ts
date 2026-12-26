@@ -19,7 +19,7 @@
         <location filename="../src/app/app.cpp" line="3687"/>
         <source>now active</source>
         <comment>label next to an active media player</comment>
-        <translation>aktualnie aktywny</translation>
+        <translation>aktywny</translation>
     </message>
     <message>
         <location filename="../src/app/app.cpp" line="3780"/>
@@ -43,7 +43,7 @@
         <location filename="../src/app/app.cpp" line="3793"/>
         <source>Waiting for Discord</source>
         <comment>status text: discord is not detected yet</comment>
-        <translation>Czekanie na Discord</translation>
+        <translation>Czekanie na Discorda</translation>
     </message>
     <message>
         <location filename="../src/app/app.cpp" line="3800"/>
@@ -79,7 +79,7 @@
         <location filename="../src/app/app.cpp" line="4514"/>
         <source>Toggle presence per application</source>
         <comment>text above the list of detected media players</comment>
-        <translation>Włącz aktywność według aplikacji</translation>
+        <translation>Włącz aktywność dla poszczególnych aplikacji</translation>
     </message>
     <message>
         <source>Player</source>
@@ -185,7 +185,7 @@
         <location filename="../src/app/app.cpp" line="3542"/>
         <source>&lt;p&gt;&lt;b&gt;{app_name} is not allowed to automate &quot;{player_name}&quot;.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Open your system settings and enable automation for &quot;{player_name}&quot; under &quot;Privacy&amp;nbsp;&amp;amp;&amp;nbsp;Security&quot; &gt; &quot;Automation&quot; &gt; &quot;{app_name}&quot;.&lt;/p&gt;</source>
         <comment>explanation for macOS users where to enable app automation</comment>
-        <translation>&lt;p&gt;&lt;b&gt;{app_name} nie ma uprawnień, żeby zautomatyzować &quot;{player_name}&quot;,&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Otwórz ustawienia systemowe i włącz automatyzację dla &quot;{player_name}&quot; pod &quot;Prywatność&amp;nbsp;&amp;amp;&amp;nbsp;Bezpieczeństwo&quot;&gt;&quot;Automatyzacja&quot;&gt;&quot;{app_name}&quot;.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;b&gt;{app_name} nie ma uprawnień, żeby zautomatyzować &quot;{player_name}&quot;,&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Otwórz ustawienia systemowe i włącz automatyzację dla &quot;{player_name}&quot; pod zakładką &quot;Prywatność&amp;nbsp;&amp;amp;&amp;nbsp;Bezpieczeństwo&quot;&gt;&quot;Automatyzacja&quot;&gt;&quot;{app_name}&quot;.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../src/app/app.cpp" line="3556"/>
@@ -466,7 +466,7 @@
         <location filename="../src/app/app.cpp" line="5985"/>
         <source>Join our Discord server</source>
         <comment>help link</comment>
-        <translation>Dołącz na nasz Discord</translation>
+        <translation>Dołącz na nasz serwer Discord</translation>
     </message>
     <message>
         <location filename="../src/app/app.cpp" line="5998"/>
@@ -558,7 +558,7 @@
 You can support the development with a donation. Click here or in the tray menu for more info.</source>
         <comment>desktop notification</comment>
         <translation>Czy podoba Ci się {app_name}?
-Możesz wesprzeć wsparcie darowizną. Kliknij tutaj lub w zasobniku dla informacji.</translation>
+Możesz wesprzeć rozwój darowizną. Kliknij tutaj lub w zasobniku po więcej informacji.</translation>
     </message>
     <message>
         <location filename="../src/app/app.cpp" line="6462"/>
@@ -643,7 +643,7 @@ Możesz wesprzeć wsparcie darowizną. Kliknij tutaj lub w zasobniku dla informa
         <location filename="../src/app/app.cpp" line="6817"/>
         <source>Installing update...</source>
         <comment>update hint text</comment>
-        <translation>Instalacja aktualizacji...</translation>
+        <translation>Instalowanie aktualizacji...</translation>
     </message>
     <message>
         <location filename="../src/app/app.cpp" line="6846"/>
@@ -764,7 +764,7 @@ Możesz wesprzeć wsparcie darowizną. Kliknij tutaj lub w zasobniku dla informa
         <location filename="../src/app/app.cpp" line="8095"/>
         <source>&lt;p&gt;&lt;b&gt;A new {app_name} version is available.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Read the changelog below to see what&apos;s new.&lt;/p&gt;</source>
         <comment>update available changelog popup</comment>
-        <translation>&lt;p&gt;&lt;b&gt;Nowa wersja {app_name} jest dostępna.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Przeczytaj zmiany poniżej, żeby zobaczyć co nowego.&lt;/p&gt;</translation>
+        <translation>&lt;p&gt;&lt;b&gt;Nowa wersja {app_name} jest dostępna.&lt;/b&gt;&lt;/p&gt;&lt;p&gt;Przeczytaj listę zmian poniżej, żeby zobaczyć co nowego.&lt;/p&gt;</translation>
     </message>
     <message>
         <location filename="../src/app/app.cpp" line="8111"/>
@@ -800,7 +800,7 @@ Możesz wesprzeć wsparcie darowizną. Kliknij tutaj lub w zasobniku dla informa
         <location filename="../src/app/app.cpp" line="8143"/>
         <source>This is only shown when a new version is launched.</source>
         <comment>popup hint</comment>
-        <translation>To widać tylko gdy nowa wersja zostanie uruchomiona.</translation>
+        <translation>To jest widoczne tylko w momencie uruchomienia nowej wersji.</translation>
     </message>
     <message>
         <location filename="../src/app/app.cpp" line="8154"/>
@@ -897,7 +897,7 @@ Możesz wesprzeć wsparcie darowizną. Kliknij tutaj lub w zasobniku dla informa
         <location filename="../src/app/news/news_dialog.cpp" line="63"/>
         <source>Close anyway</source>
         <comment>Close a dialog anyways</comment>
-        <translation>Zamknij mimo wszystko</translation>
+        <translation>Zamknij mimo to</translation>
     </message>
     <message>
         <location filename="../src/app/news/news_dialog.cpp" line="115"/>
@@ -923,7 +923,7 @@ Możesz wesprzeć wsparcie darowizną. Kliknij tutaj lub w zasobniku dla informa
         <location filename="../src/app/settings/window.cpp" line="697"/>
         <source>General</source>
         <comment>settings category</comment>
-        <translation>Główne</translation>
+        <translation>Ogólne</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="700"/>
@@ -956,7 +956,7 @@ Możesz wesprzeć wsparcie darowizną. Kliknij tutaj lub w zasobniku dla informa
         <location filename="../src/app/settings/window.cpp" line="339"/>
         <source>Drop your license file in this window to import it.</source>
         <comment>Scrobbling: Text that is shown when dragging a scrobbling license file into the settings window to import it</comment>
-        <translation>Wrzuć Twój plik licencji w tym oknie, żeby zaimportować.</translation>
+        <translation>Wrzuć Twój plik licencji w tym oknie, żeby go zaimportować.</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="696"/>
@@ -1072,7 +1072,7 @@ Możesz wesprzeć wsparcie darowizną. Kliknij tutaj lub w zasobniku dla informa
         <location filename="../src/app/settings/window.cpp" line="1340"/>
         <source>Open the settings when the app is launched again</source>
         <comment>general setting: open the settings window, when the app is already running and it is launched again</comment>
-        <translation>Otwórz ustawienia, gdy aplikacja zostanie uruchomiona podczas działania w tle</translation>
+        <translation>Otwórz ustawienia, gdy aplikacja zostanie uruchomiona ponownie</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="1396"/>
@@ -1126,7 +1126,7 @@ Możesz wesprzeć wsparcie darowizną. Kliknij tutaj lub w zasobniku dla informa
         <location filename="../src/app/settings/window.cpp" line="1550"/>
         <source>View changelog</source>
         <comment>general settings: opens the changelog popup</comment>
-        <translation>Zobacz zmiany</translation>
+        <translation>Zobacz listę zmian</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="1570"/>
@@ -1211,7 +1211,7 @@ Możesz wesprzeć wsparcie darowizną. Kliknij tutaj lub w zasobniku dla informa
         <location filename="../src/app/settings/window.cpp" line="3734"/>
         <source>Network error</source>
         <comment>A request to an external server failed due to a network error</comment>
-        <translation>Błąd sieciowy</translation>
+        <translation>Błąd sieci</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="3766"/>
@@ -1229,7 +1229,7 @@ Możesz wesprzeć wsparcie darowizną. Kliknij tutaj lub w zasobniku dla informa
         <location filename="../src/app/settings/window.cpp" line="4202"/>
         <source>Toggle presence per Discord user</source>
         <comment>discord settings group: overview over all media players and their enabled state</comment>
-        <translation>Przełącz aktywność między użytkownikami Discord</translation>
+        <translation>Przełącz aktywność między kontami Discord</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4915"/>
@@ -1257,7 +1257,7 @@ Możesz wesprzeć wsparcie darowizną. Kliknij tutaj lub w zasobniku dla informa
         <location filename="../src/app/settings/window.cpp" line="4941"/>
         <source>Send your country code</source>
         <comment>music API configuration setting: this sends the user&apos;s country code, e.g. &apos;US&apos;, to music APIs for localized search results</comment>
-        <translation>Wyślij kod swojego kraju</translation>
+        <translation>Podaj kod swojego kraju</translation>
     </message>
     <message>
         <source>Show &quot;{music_activity_name}&quot; instead of the player name</source>
@@ -1385,7 +1385,7 @@ Możesz wesprzeć wsparcie darowizną. Kliknij tutaj lub w zasobniku dla informa
         <location filename="../src/app/settings/window.cpp" line="1419"/>
         <source>Show the welcome page when opening the settings</source>
         <comment>general setting: whether to show the welcome page with an introduction to the app when opening the settings</comment>
-        <translation>Wyświetlaj stronę powitalnę po otwarciu ustawień</translation>
+        <translation>Wyświetlaj stronę powitalną po otwarciu ustawień</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="1630"/>
@@ -1427,7 +1427,7 @@ Możesz wesprzeć wsparcie darowizną. Kliknij tutaj lub w zasobniku dla informa
         <location filename="../src/app/settings/window.cpp" line="1802"/>
         <source>{hours} hours</source>
         <comment>A number of hours, plural version. Keep as short as possible due to limited space</comment>
-        <translation>{hours} godzin</translation>
+        <translation>{hours} godzin(y)</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="1811"/>
@@ -1564,13 +1564,13 @@ Możesz wesprzeć wsparcie darowizną. Kliknij tutaj lub w zasobniku dla informa
         <location filename="../src/app/settings/window.cpp" line="2966"/>
         <source>Paused media</source>
         <comment>discord appearance setting group</comment>
-        <translation>Zatrzymane media</translation>
+        <translation>Wstrzymane media</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2969"/>
         <source>Show paused media in your status</source>
         <comment>appearance setting</comment>
-        <translation>Wyświetl zatrzymane media w statusie</translation>
+        <translation>Wyświetl wstrzymane media w statusie</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2973"/>
@@ -1582,7 +1582,7 @@ Możesz wesprzeć wsparcie darowizną. Kliknij tutaj lub w zasobniku dla informa
         <location filename="../src/app/settings/window.cpp" line="2977"/>
         <source>Never show ended media as paused</source>
         <comment>appearance setting</comment>
-        <translation>Nigdy nie pokazuj skończonych piosenek jako wstrzymane</translation>
+        <translation>Nigdy nie pokazuj skończonych mediów jako wstrzymane</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="2999"/>
@@ -1600,7 +1600,7 @@ Możesz wesprzeć wsparcie darowizną. Kliknij tutaj lub w zasobniku dla informa
         <location filename="../src/app/settings/window.cpp" line="3158"/>
         <source>Show a paused icon when music is paused</source>
         <comment>appearance setting</comment>
-        <translation>Pokaż ikonę wstrzymania po zatrzymaniu muzyki</translation>
+        <translation>Pokaż ikonę wstrzymania po wstrzymaniu muzyki</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="3122"/>
@@ -1745,13 +1745,13 @@ Możesz wesprzeć wsparcie darowizną. Kliknij tutaj lub w zasobniku dla informa
         <location filename="../src/app/settings/window.cpp" line="3981"/>
         <source>Disable all players by default</source>
         <comment>discord setting: ensures that all players are disabled by default and must be enabled explicitly to appear in the status</comment>
-        <translation>Wyłącz domyślnie wszystkie odtwarzacze</translation>
+        <translation>Domyślnie wyłączaj wszystkie odtwarzacze</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4002"/>
         <source>Toggle presence per application</source>
         <comment>discord settings group: overview over all media players and their enabled state</comment>
-        <translation>Przełącz aktywność według aplikacji</translation>
+        <translation>Przełącz aktywność dla poszczególnych aplikacji</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4132"/>
@@ -1798,7 +1798,7 @@ Możesz wesprzeć wsparcie darowizną. Kliknij tutaj lub w zasobniku dla informa
         <location filename="../src/app/settings/window.cpp" line="4444"/>
         <source>It can happen that the native system interface stops working with the next macOS update. Enable this option to automatically switch to AppleScript then.</source>
         <comment>media detection explanation: please use the same translations that were used for &quot;Use native system interfaces&quot; and &quot;Use AppleScript automation&quot;</comment>
-        <translation>Może się zdarzyć, że natywny interfejs przestanie działać po następnej aktualizacji macOS. Włącz tą opcję, by w takim przypadku się automatycznie przełączyło na AppleScript.</translation>
+        <translation>Może się zdarzyć, że natywny interfejs przestanie działać po następnej aktualizacji macOS. Włącz tę opcję, by w takim przypadku się automatycznie przełączyło na AppleScript.</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4555"/>
@@ -1851,7 +1851,7 @@ Możesz wesprzeć wsparcie darowizną. Kliknij tutaj lub w zasobniku dla informa
         <location filename="../src/app/settings/window.cpp" line="4679"/>
         <source>Use the Apple Music API, when listening to Apple Music</source>
         <comment>services setting</comment>
-        <translation>Używaj Apple Music API, podczas słuchania Apple Music</translation>
+        <translation>Używaj Apple Music API, podczas słuchania na Apple Music</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4691"/>
@@ -1914,7 +1914,7 @@ Możesz wesprzeć wsparcie darowizną. Kliknij tutaj lub w zasobniku dla informa
         <location filename="../src/app/settings/window.cpp" line="5249"/>
         <source>Personal Spotify API credentials</source>
         <comment>music API configuration group</comment>
-        <translation>Osobiste dane uwierzytelniania dla Spotify API</translation>
+        <translation>Osobiste dane uwierzytelniające dla Spotify API</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="702"/>
@@ -1940,7 +1940,7 @@ Możesz wesprzeć wsparcie darowizną. Kliknij tutaj lub w zasobniku dla informa
         <location filename="../src/app/settings/window.cpp" line="3410"/>
         <source>Clicking the title opens the track page</source>
         <comment>appearance setting</comment>
-        <translation>Kliknięcie tytułu otwiera stronę piosenki</translation>
+        <translation>Kliknięcie tytułu otwiera stronę utworu</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="3192"/>
@@ -2005,7 +2005,7 @@ Możesz wesprzeć wsparcie darowizną. Kliknij tutaj lub w zasobniku dla informa
         <location filename="../src/app/settings/window.cpp" line="3398"/>
         <source>The song link button is only shown for streaming services and only, if the respective music API is enabled under {services_panel}. It is always shown, if &quot;{setting_name}&quot; under {section_name} is disabled, to comply with music API terms.</source>
         <comment>TODO</comment>
-        <translation>Przycisk do piosenki jest tylko wyświetlany dla serwisów streamingowych, i tylko jeśli konkretne API jest włączone w {services_panel}. Jest zawsze wyświetlane, jeśli &quot;{setting_name}&quot; w {section_name} jest wyłączone, żeby działać na warunkach API.</translation>
+        <translation>Przycisk do piosenki jest tylko wyświetlany dla serwisów streamingowych, i tylko jeśli konkretne API jest włączone w {services_panel}. Jest zawsze wyświetlane, jeśli &quot;{setting_name}&quot; w {section_name} jest wyłączone, żeby postępować z warunkami API.</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="3462"/>
@@ -2077,7 +2077,7 @@ Możesz wesprzeć wsparcie darowizną. Kliknij tutaj lub w zasobniku dla informa
         <location filename="../src/app/settings/window.cpp" line="4667"/>
         <source>Credentials required</source>
         <comment>music API configuration: Pop-up title for the banner that shows when trying to enable a music API that requires credentials, i.e. username and password or a client ID and client secret</comment>
-        <translation>Wymagane Dane Uwierzytelniające</translation>
+        <translation>Wymagane Dane uwierzytelniające</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="4771"/>
@@ -2153,7 +2153,7 @@ Możesz wesprzeć wsparcie darowizną. Kliknij tutaj lub w zasobniku dla informa
         <location filename="../src/app/settings/window.cpp" line="5290"/>
         <source>Personal TIDAL API credentials</source>
         <comment>music API configuration group</comment>
-        <translation>Osobiste dane uwierzytelniania dla TIDAL API</translation>
+        <translation>Osobiste dane uwierzytelniające dla TIDAL API</translation>
     </message>
     <message>
         <location filename="../src/app/settings/window.cpp" line="5299"/>
@@ -2402,7 +2402,7 @@ Możesz wesprzeć wsparcie darowizną. Kliknij tutaj lub w zasobniku dla informa
         <location filename="../vendor/qt-components/src/components/general/DonatePanel.cpp" line="75"/>
         <source>{app_name} is made by a single developer and relies on donations from users like you to receive continuous updates. Donations also make it possible to spend time working on new features like &lt;a {scrobbling_attributes}&gt;Scrobbling&lt;/a&gt; and &lt;a {listening_along_attributes}&gt;Listening along&lt;/a&gt;.</source>
         <comment>donation settings panel: introduction text</comment>
-        <translation>{app_name} jest stworzone przez pojedynczego dewelopera i polega na donacjach od użytkowników takich jak Ty do otrzymania regularnych aktualizacji. Donacje również umożliwiają na spędzanie czasu nad nowymi funkcjami jak &lt;a {scrobbling_attributes}&gt;Scrobbling&lt;/a&gt; czy &lt;a {listening_along_attributes}&gt;Wspólne słuchanie&lt;/a&gt;.</translation>
+        <translation>{app_name} jest stworzone przez jednego dewelopera i polega na wsparciu od użytkowników takich jak Ty, żeby otrzymywać regularne aktualizacje. Wsparcie również pozwala na spędzanie czasu nad nowymi funkcjami jak &lt;a {scrobbling_attributes}&gt;Scrobblowanie&lt;/a&gt; czy &lt;a {listening_along_attributes}&gt;Wspólne słuchanie&lt;/a&gt;.</translation>
     </message>
     <message>
         <location filename="../vendor/qt-components/src/components/general/DonatePanel.cpp" line="102"/>
